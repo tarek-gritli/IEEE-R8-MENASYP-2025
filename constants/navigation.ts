@@ -19,8 +19,4 @@ export const navbarLinks: NavbarLink[] = [
     route: "/partners",
     label: "Partners",
   },
-  {
-    route: "/faq",
-    label: "FAQ",
-  },
 ];
