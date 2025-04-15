@@ -32,7 +32,7 @@ jobs:
           username: ${{ secrets.ftp_username }}
           password: ${{ secrets.ftp_password }}
           local-dir: out/
-          server-dir: /menasyp.ieee.tn/
+          server-dir: /mena-syp.ieee.tn/
           dry-run: true
       - name: 📂 Deploy in FTP Server
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -41,5 +41,5 @@ jobs:
           username: ${{ secrets.ftp_username }}
           password: ${{ secrets.ftp_password }}
           local-dir: out/
-          server-dir: /menasyp.ieee.tn/
+          server-dir: /mena-syp.ieee.tn/
           log-level: verbose
