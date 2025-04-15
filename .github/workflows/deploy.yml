@@ -25,6 +25,14 @@ jobs:
           npm install
           npm run build
 
+      - name: 🐛 Debug Out Directory Contents
+        working-directory: out/
+        run: ls -la
+      
+      - name: 🐛 Debug Current Directory Contents
+        working-directory: .
+        run: ls -la
+      
       - name: 📂 Deploy in ftp server
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
