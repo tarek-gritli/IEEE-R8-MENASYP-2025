@@ -25,23 +25,26 @@ const Footer = () => {
         </div>
         <div className="flex flex-row gap-6 justify-center">
           <Link
-            href="#"
+            href="https://www.facebook.com/mesyp2023/"
             aria-label="Facebook"
             className="text-white hover:text-primary100 transition-colors duration-300"
+            target="_blank"
           >
             <Facebook size={30} strokeWidth={1.5} />
           </Link>
           <Link
-            href="#"
+            href="https://www.instagram.com/ieee.mesyp/"
             aria-label="Instagram"
             className="text-white hover:text-primary100 transition-colors duration-300"
+            target="_blank"
           >
             <Instagram size={30} strokeWidth={1.5} />
           </Link>
           <Link
-            href="#"
+            href="https://www.linkedin.com/company/ieee-mesyp-2023/"
             aria-label="LinkedIn"
             className="text-white hover:text-primary100 transition-colors duration-300"
+            target="_blank"
           >
             <Linkedin size={30} strokeWidth={1.5} />
           </Link>
