@@ -23,6 +23,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <link
+          rel="icon"
+          href="/images/favicon-light.ico"
+          media="(prefers-color-scheme: light)"
+        />
+        <link
+          rel="icon"
+          href="/images/favicon-dark.ico"
+          media="(prefers-color-scheme: dark)"
+        />
+      </head>
       <body
         className={`${instrumentSans.variable} antialiased flex flex-col min-h-screen`}
       >
