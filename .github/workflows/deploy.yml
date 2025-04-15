@@ -25,7 +25,7 @@ jobs:
       - name: 🐛 Debug Current Directory Contents
         working-directory: .
         run: ls -la
-      - name: 📂 Test FTP Deploy (Dry Run)
+      - name: 📂 Test FTP Deploy to First Server (Dry Run) 
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftp.smart-sfax.org
@@ -34,7 +34,7 @@ jobs:
           local-dir: out/
           server-dir: /mena-syp.ieee.tn/
           dry-run: true
-      - name: 📂 Deploy in FTP Server
+      - name: 📂 Deploy in FTP Server to First Server
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftp.smart-sfax.org
@@ -43,3 +43,21 @@ jobs:
           local-dir: out/
           server-dir: /mena-syp.ieee.tn/
           log-level: verbose
+      - name: 📂 Test FTP Deploy to Second Server (Dry Run)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+            server: ftp.smart-sfax.org
+            username: ${{ secrets.ftp_username }}
+            password: ${{ secrets.ftp_password }}
+            local-dir: out/
+            server-dir: /menasyp.ieee.tn/
+            dry-run: true
+      - name: 📂 Deploy in FTP Server to Second Server
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+            server: ftp.smart-sfax.org
+            username: ${{ secrets.ftp_username }}
+            password: ${{ secrets.ftp_password }}
+            local-dir: out/
+            server-dir: /menasyp.ieee.tn/
+            log-level: verbose
