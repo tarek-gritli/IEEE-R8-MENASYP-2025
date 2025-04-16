@@ -51,7 +51,11 @@ const Hero = () => {
             <span className="text-white font-medium">Gammarth, Tunisia</span>
           </div>
         </div>
-        <ActionButton text="Register Now" className="mt-4" />
+        <ActionButton
+          text="Registration coming soon"
+          className="mt-4"
+          disabled={true}
+        />
       </div>
     </HeroGradient>
   );
