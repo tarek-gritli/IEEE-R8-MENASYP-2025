@@ -14,7 +14,7 @@ const Section = ({
   return (
     <section
       id="partners"
-      className={`bg-dark min-h-screen flex flex-col py-12 px-4 ${className}`}
+      className={`bg-dark flex flex-col py-8 sm:py-10 md:py-12 px-3 sm:px-4 ${className}`}
     >
       <TextWithPattern title={title} description={description} />
 

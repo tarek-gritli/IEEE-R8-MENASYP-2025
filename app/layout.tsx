@@ -35,9 +35,7 @@ export default function RootLayout({
           media="(prefers-color-scheme: dark)"
         />
       </head>
-      <body
-        className={`${instrumentSans.variable} antialiased flex flex-col min-h-screen`}
-      >
+      <body className={`${instrumentSans.variable} antialiased`}>
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
