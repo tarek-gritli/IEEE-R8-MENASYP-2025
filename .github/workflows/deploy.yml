@@ -14,6 +14,15 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20.x"
+      - name: save cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ${{ github.workspace }}/.next/cache
+          key: ${{ runner.os }}-nextjs-${{ hashFiles('**/package-lock.json') }}-${{ hashFiles('**/*.js', '**/*.jsx', '**/*.ts', '**/*.tsx') }}
+          restore-keys: |
+            ${{ runner.os }}-nextjs-${{ hashFiles('**/package-lock.json') }}-
       - name: 🔨 Build Project
         working-directory: .
         run: |
@@ -25,7 +34,7 @@ jobs:
       - name: 🐛 Debug Current Directory Contents
         working-directory: .
         run: ls -la
-      - name: 📂 Test FTP Deploy to First Server (Dry Run) 
+      - name: 📂 Test FTP Deploy to First Server (Dry Run)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftp.smart-sfax.org
@@ -46,18 +55,18 @@ jobs:
       - name: 📂 Test FTP Deploy to Second Server (Dry Run)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-            server: ftp.smart-sfax.org
-            username: ${{ secrets.ftp_username }}
-            password: ${{ secrets.ftp_password }}
-            local-dir: out/
-            server-dir: /menasyp.ieee.tn/
-            dry-run: true
+          server: ftp.smart-sfax.org
+          username: ${{ secrets.ftp_username }}
+          password: ${{ secrets.ftp_password }}
+          local-dir: out/
+          server-dir: /menasyp.ieee.tn/
+          dry-run: true
       - name: 📂 Deploy in FTP Server to Second Server
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-            server: ftp.smart-sfax.org
-            username: ${{ secrets.ftp_username }}
-            password: ${{ secrets.ftp_password }}
-            local-dir: out/
-            server-dir: /menasyp.ieee.tn/
-            log-level: verbose
+          server: ftp.smart-sfax.org
+          username: ${{ secrets.ftp_username }}
+          password: ${{ secrets.ftp_password }}
+          local-dir: out/
+          server-dir: /menasyp.ieee.tn/
+          log-level: verbose
