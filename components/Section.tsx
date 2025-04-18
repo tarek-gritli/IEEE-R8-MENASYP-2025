@@ -8,7 +8,7 @@ const Section = ({
   className = "",
 }: {
   title: string;
-  description: string;
+  description?: string;
   children: React.ReactNode;
   id?: string;
   className?: string;
