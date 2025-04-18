@@ -34,14 +34,14 @@ const TunisiaImages = ({ isHomePage }: { isHomePage: boolean }) => {
           </div>
 
           {isHomePage && (
-            <div className="flex flex-col items-center justify-center bg-[#1B1123] h-64 sm:h-48 md:h-56 lg:h-72">
+            <div className="flex flex-col items-center justify-center bg-[#1B1123] h-64 sm:h-48 md:h-56 lg:h-72 py-8">
               <div className="flex flex-col items-center justify-center text-white text-center gap-2 relative w-full h-full p-4">
                 <Image
                   src="/images/countries/tunisia.png"
                   alt="Tunisia flag symbol"
-                  width={80}
+                  width={120}
                   height={80}
-                  className="w-20 h-16 sm:w-20 sm:h-16 md:w-20 md:h-16 lg:w-24 lg:h-20"
+                  className="w-20 h-13 sm:w-20 sm:h-13 md:w-20 md:h-13 lg:w-24 lg:h-17"
                 />
                 <p className="text-xl sm:text-lg md:text-2xl lg:text-3xl font-bold">
                   Tunisia

@@ -15,7 +15,6 @@ const Footer = () => {
               alt="MenaSYP logo"
               width={120}
               height={100}
-              layout="responsive"
             />
           </div>
 
