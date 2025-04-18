@@ -167,6 +167,7 @@
     /* Fallback */
     background-position: bottom;
     background-repeat: repeat-x;
+    padding: 2rem;
   }
 
   .tunisia-image-border {
