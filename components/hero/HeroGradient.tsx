@@ -27,10 +27,19 @@ const HeroGradient = ({
   if (backgroundType === "image") {
     return (
       <section
-        className={`h-screen w-full ${className}`}
-        style={baseGradientStyle}
+        className={`h-screen w-full relative overflow-hidden ${className}`}
       >
-        {children}
+        <div
+          className="absolute inset-0 bg-gray-900"
+          style={{
+            backgroundImage: `linear-gradient(180deg, rgba(0, 0, 0, 0) 20%, rgba(44, 28, 56, 1) 100%),
+                            linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 100%)`,
+          }}
+        />
+
+        <div className="absolute inset-0 z-10" style={baseGradientStyle} />
+
+        <div className="relative z-20 h-full w-full">{children}</div>
       </section>
     );
   } else if (backgroundType === "video") {
@@ -38,7 +47,6 @@ const HeroGradient = ({
       <section
         className={`h-screen w-full relative overflow-hidden ${className}`}
       >
-        {/* Show a background color or gradient initially */}
         <div
           className="absolute inset-0 bg-gray-900"
           style={{
