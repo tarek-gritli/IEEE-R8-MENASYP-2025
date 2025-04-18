@@ -4,19 +4,19 @@ export const navbarLinks: NavbarLink[] = [
     label: "Home",
   },
   {
-    route: "/about-tunisia",
+    route: "/about-tunisia/",
     label: "Tunisia",
   },
   {
-    route: "/about-us",
+    route: "/about-us/",
     label: "About",
   },
   {
-    route: "/program",
+    route: "/program/",
     label: "Program",
   },
   {
-    route: "/partners",
+    route: "/partners/",
     label: "Partners",
   },
 ];
