@@ -31,7 +31,7 @@ export default function AboutStudentBranch() {
         </div>
         <div className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
-            src="/images/ieee-sb-stacked.png"
+            src="/images/ieee-sb-stacked.png?v=2"
             alt="Stacked IEEE images"
             width={800}
             height={400}
