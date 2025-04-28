@@ -1,0 +1,17 @@
+# Enable custom error pages
+ErrorDocument 404 /404.html
+
+# Prevent directory listings
+Options -Indexes
+
+# Handle Next.js routes if needed
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  # If the requested resource doesn't exist as a file or directory
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  # For all other routes that don't match files, serve 404.html
+  RewriteRule ^ /404.html [L]
+</IfModule>
