@@ -30,7 +30,7 @@ const Footer = () => {
 
           <div className="flex gap-6">
             <Link
-              href="https://www.facebook.com/mesyp2023/"
+              href="https://www.facebook.com/menasyp2025"
               aria-label="Facebook"
               className="text-white hover:text-primary100 transition-colors duration-300"
               target="_blank"
@@ -42,7 +42,7 @@ const Footer = () => {
               />
             </Link>
             <Link
-              href="https://www.instagram.com/ieee.mesyp/"
+              href="https://www.instagram.com/menasyp2025"
               aria-label="Instagram"
               className="text-white hover:text-primary100 transition-colors duration-300"
               target="_blank"
