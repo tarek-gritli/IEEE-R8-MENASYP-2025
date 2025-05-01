@@ -4,16 +4,19 @@ import { useEffect } from "react";
 
 export default function Custom404() {
   useEffect(() => {
+    // Set fallback background early
     document.body.style.margin = "0";
     document.body.style.padding = "0";
     document.documentElement.style.height = "100%";
     document.body.style.height = "100%";
+    document.body.style.backgroundColor = "#1f1f1f";
 
     return () => {
       document.body.style.margin = "";
       document.body.style.padding = "";
       document.documentElement.style.height = "";
       document.body.style.height = "";
+      document.body.style.backgroundColor = "";
     };
   }, []);
 
@@ -22,6 +25,24 @@ export default function Custom404() {
       <Head>
         <title>404 - Page Not Found</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link
+          rel="icon"
+          href="/images/favicon-light.ico"
+          media="(prefers-color-scheme: light)"
+        />
+        <link
+          rel="icon"
+          href="/images/favicon-dark.ico"
+          media="(prefers-color-scheme: dark)"
+        />
+        <style>{`
+          html, body {
+            background-color: #1f1f1f;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+          }
+        `}</style>
       </Head>
 
       <div
@@ -34,7 +55,7 @@ export default function Custom404() {
           width: "100%",
           position: "relative",
           overflow: "hidden",
-          backgroundColor: "#1f1f1f",
+          backgroundColor: "#1f1f1f", // fallback
         }}
       >
         <div
