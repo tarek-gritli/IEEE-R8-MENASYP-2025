@@ -1,6 +1,7 @@
-import { ArrowDown } from "lucide-react";
+"use client";
+
 import Image from "next/image";
-import Link from "next/link";
+import { ArrowDown } from "lucide-react";
 
 interface HeroTextProps {
   imgSrc: string;
@@ -21,6 +22,16 @@ const HeroText = ({
   arrowText,
   takeMeTo,
 }: HeroTextProps) => {
+  const scrollToSection = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const element = document.getElementById(takeMeTo);
+    if (element) {
+      window.scrollTo({
+        top: element.offsetTop,
+        behavior: "smooth",
+      });
+    }
+  };
   return (
     <div className="flex flex-col items-center justify-center h-full">
       <Image src={imgSrc} alt={altText} width={imgDim} height={imgDim} />
@@ -31,9 +42,9 @@ const HeroText = ({
       </div>
       <div className="flex flex-col items-center justify-center hero-text-description gap-4 mt-4">
         <p className="font-medium">{arrowText}</p>
-        <Link href={takeMeTo} className="font-medium">
-          <ArrowDown className="animate-bounce cursor-pointer" size={24} />
-        </Link>
+        <div onClick={scrollToSection} className="font-medium cursor-pointer">
+          <ArrowDown className="animate-bounce" size={24} />
+        </div>
       </div>
     </div>
   );

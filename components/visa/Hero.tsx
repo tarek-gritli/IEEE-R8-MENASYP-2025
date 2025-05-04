@@ -13,7 +13,7 @@ const Hero = () => {
         title="Visa Requirements"
         description="Visa requirements for travelers to Tunisia"
         arrowText="Check them out"
-        takeMeTo=""
+        takeMeTo="visa-free"
       />
     </HeroGradient>
   );

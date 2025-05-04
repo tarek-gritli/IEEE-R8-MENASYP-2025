@@ -4,7 +4,7 @@ import ImportantNotes from "@/components/visa/ImportantNotes";
 import OrganizedTour from "@/components/visa/OrganizedTour";
 import SpecialDuration from "@/components/visa/SpecialDuration";
 import VisaApplication from "@/components/visa/VisaApplication";
-import VisaPolicy from "@/components/visa/VisaPolicy";
+import VisaPolicy from "@/components/visa/VisaFree";
 import Image from "next/image";
 import Link from "next/link";
 
