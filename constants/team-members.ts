@@ -22,7 +22,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: "Eya Makni",
     title: "Ceremonies Manager",
-    image: "/images/oc/hanine.png",
+    image: "/images/oc/eya-makni.png",
   },
   {
     name: "Mohamed Amine Elkadhi",
@@ -32,7 +32,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: "Mayess Boussaada",
     title: "Social Activities Manager",
-    image: "/images/oc/hanine.png",
+    image: "/images/oc/mayess-boussaada.png",
   },
   {
     name: "Aya Gaaloul",
