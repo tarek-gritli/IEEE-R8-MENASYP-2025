@@ -34,6 +34,16 @@ export default function RootLayout({
           href="/images/favicon-dark.ico"
           media="(prefers-color-scheme: dark)"
         />
+        <link
+          rel="apple-touch-icon"
+          href="/images/favicon-light.ico"
+          media="(prefers-color-scheme: light)"
+        />
+        <link
+          rel="apple-touch-icon"
+          href="/images/favicon-dark.ico"
+          media="(prefers-color-scheme: dark)"
+        />
       </head>
       <body className={`${instrumentSans.variable} antialiased bg-dark`}>
         <Navbar />
