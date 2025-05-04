@@ -25,7 +25,7 @@ const HeroText = ({
     <div className="flex flex-col items-center justify-center h-full">
       <Image src={imgSrc} alt={altText} width={imgDim} height={imgDim} />
 
-      <div className="flex flex-col items-center justify-center gap-2 mt-4">
+      <div className="flex flex-col items-center justify-center text-center gap-2 mt-4">
         <h1 className="text-white text-3xl font-bold">{title}</h1>
         <p className="text-white text-xl font-medium">{description}</p>
       </div>
