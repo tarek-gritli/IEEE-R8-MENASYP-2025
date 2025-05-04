@@ -8,6 +8,10 @@ export const navbarLinks: NavbarLink[] = [
     label: "Tunisia",
   },
   {
+    route: "/visa/",
+    label: "Visa",
+  },
+  {
     route: "/about-us/",
     label: "About",
   },

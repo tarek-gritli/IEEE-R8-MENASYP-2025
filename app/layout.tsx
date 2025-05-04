@@ -35,7 +35,7 @@ export default function RootLayout({
           media="(prefers-color-scheme: dark)"
         />
       </head>
-      <body className={`${instrumentSans.variable} antialiased`}>
+      <body className={`${instrumentSans.variable} antialiased bg-dark`}>
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
