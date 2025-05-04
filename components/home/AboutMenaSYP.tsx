@@ -16,7 +16,7 @@ export default function AboutSection() {
           </p>
 
           <p className="text-base md:text-lg font-medium">
-            Taking place from August 27-31, 2025, in Gammarth, Tunis, Tunisia,
+            Taking place from August 27-29, 2025, in Gammarth, Tunis, Tunisia,
             MENASYP 2025 aims to empower participants, foster professional
             growth, and build meaningful connections through a dynamic program
             of technical workshops, keynote sessions, industrial tours, and
