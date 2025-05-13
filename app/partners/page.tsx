@@ -7,7 +7,6 @@ export default function PartnersPage() {
     <div>
       <Hero />
       <Partners />
-      <Sponsors />
     </div>
   );
 }
