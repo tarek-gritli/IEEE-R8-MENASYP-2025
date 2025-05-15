@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Calendar, MapPin } from "lucide-react";
 import ActionButton from "../ActionButton";
 import HeroGradient from "../hero/HeroGradient";
+import Link from "next/link";
 
 const Hero = () => {
   const [daysLeft, setDaysLeft] = useState<number | null>(null);
@@ -51,11 +52,13 @@ const Hero = () => {
             <span className="text-white font-medium">Gammarth, Tunisia</span>
           </div>
         </div>
-        <ActionButton
-          text="Registration coming soon"
-          className="mt-4"
-          disabled={true}
-        />
+        <Link href="/registration">
+          <ActionButton
+            text="Register Now!"
+            className="mt-4"
+            disabled={false}
+          />
+        </Link>
       </div>
     </HeroGradient>
   );
