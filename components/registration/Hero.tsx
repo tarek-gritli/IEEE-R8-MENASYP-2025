@@ -28,7 +28,7 @@ const Hero = () => {
           height={300}
         />
         <div className="flex flex-col items-center justify-center hero-text-description gap-4 mt-4">
-          <p className="font-medium">Register Now!</p>
+          <p className="font-medium">Pre-Register Now!</p>
           <div onClick={scrollToSection} className="font-medium cursor-pointer">
             <ArrowDown className="animate-bounce" size={24} />
           </div>
