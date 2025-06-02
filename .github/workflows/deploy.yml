@@ -1,7 +1,8 @@
 name: 🚀 DEPLOYING MENASYP's Website
 on:
-  schedule:
-    - cron: "0 19 * * *"
+  push:
+    branches:
+      - main
 jobs:
   web-deploy:
     name: 🎉 Deploy
