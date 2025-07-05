@@ -1,50 +1,17 @@
-export const sponsors: Sponsor[] = [
+export const sponsors: Contributor[] = [
   {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
+    title: "IEEE AESS",
+    imageSrc: "/images/ieee-sponsors/ieee-aess.png",
+    altText: "IEEE Aerospace and Electronic Systems Society logo",
   },
   {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
+    title: "IEEE PELS",
+    imageSrc: "/images/ieee-sponsors/ieee-pels.png",
+    altText: "IEEE Power Electronics Society logo",
   },
   {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
-  },
-  {
-    name: "Google",
-    image: "/images/sponsors/google-pattern.png",
+    title: "IEEE Foundation",
+    imageSrc: "/images/ieee-sponsors/ieee-foundation.png",
+    altText: "IEEE Foundation logo",
   },
 ];

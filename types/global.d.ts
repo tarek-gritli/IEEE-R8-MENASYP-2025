@@ -42,11 +42,6 @@ interface CountryWithDuration extends Country {
   duration: number;
 }
 
-interface Sponsor {
-  name: string;
-  image: string;
-}
-
 interface ProgramEvent {
   title: string;
   icon: string | React.ReactNode;
