@@ -52,9 +52,9 @@ const Hero = () => {
             <span className="text-white font-medium">Gammarth, Tunisia</span>
           </div>
         </div>
-        <Link href="/pre-registration">
+        <Link href="/registration">
           <ActionButton
-            text="Pre-Register Now!"
+            text="Register Now!"
             className="mt-4"
             disabled={false}
           />
