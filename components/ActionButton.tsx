@@ -1,4 +1,8 @@
+"use client";
+
 import { Button } from "./ui/button";
+import { motion } from "framer-motion";
+import { buttonTap } from "@/lib/animations/variants";
 
 interface ActionButtonProps {
   text: string;
@@ -22,15 +26,21 @@ const ActionButton = ({
   };
 
   return (
-    <Button
-      className={`bg-primary100 cursor-pointer hover:bg-[#C31B44] font-bold text-white transition-all duration-300 ${
-        sizeClasses[size]
-      } ${className || ""}`}
-      onClick={onClick}
-      disabled={disabled}
+    <motion.div
+      whileHover={{ scale: 1.05 }}
+      whileTap={buttonTap.tap}
+      transition={{ type: "spring", stiffness: 400, damping: 25 }}
     >
-      {text}
-    </Button>
+      <Button
+        className={`bg-primary100 cursor-pointer hover:bg-[#C31B44] font-bold text-white transition-all duration-300 ${
+          sizeClasses[size]
+        } ${className || ""}`}
+        onClick={onClick}
+        disabled={disabled}
+      >
+        {text}
+      </Button>
+    </motion.div>
   );
 };
 

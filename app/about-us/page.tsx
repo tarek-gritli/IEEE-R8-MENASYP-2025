@@ -4,17 +4,20 @@ import ParticipatingCountries from "@/components/about-us/ParticipatingCountries
 import AboutTunisiaSection from "@/components/about-us/AboutTunisiaSection";
 import AboutStudentBranch from "@/components/about-us/AboutStudentBranch";
 import MeetOurTeam from "@/components/about-us/MeetOurTeam";
+import { PageTransition } from "@/lib/animations/PageTransition";
 
 const AboutUs = () => {
   return (
-    <div>
-      <Hero />
-      <AboutMenaSYP />
-      <ParticipatingCountries />
-      <AboutTunisiaSection />
-      <AboutStudentBranch />
-      <MeetOurTeam />
-    </div>
+    <PageTransition>
+      <div>
+        <Hero />
+        <AboutMenaSYP />
+        <ParticipatingCountries />
+        <AboutTunisiaSection />
+        <AboutStudentBranch />
+        <MeetOurTeam />
+      </div>
+    </PageTransition>
   );
 };
 

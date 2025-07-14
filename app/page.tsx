@@ -4,16 +4,19 @@ import ParticipatingCountries from "@/components/home/ParticipatingCountries";
 import Partners from "@/components/Partners";
 import Sponsors from "@/components/Sponsors";
 import TunisiaImages from "@/components/tunisia-images";
+import { PageTransition } from "@/lib/animations/PageTransition";
 
 export default function Home() {
   return (
-    <div>
-      <Hero />
-      <AboutMenaSYP />
-      <TunisiaImages isHomePage={true} />
-      <ParticipatingCountries />
-      <Partners />
-      <Sponsors />
-    </div>
+    <PageTransition>
+      <div>
+        <Hero />
+        <AboutMenaSYP />
+        <TunisiaImages isHomePage={true} />
+        <ParticipatingCountries />
+        <Partners />
+        <Sponsors />
+      </div>
+    </PageTransition>
   );
 }

@@ -1,4 +1,7 @@
+"use client";
+
 import TextWithPattern from "./TextWithPattern";
+import { FadeInUp } from "@/lib/animations/components";
 
 const Section = ({
   title,
@@ -20,7 +23,9 @@ const Section = ({
     >
       <TextWithPattern title={title} description={description} />
 
-      {children}
+      <FadeInUp>
+        {children}
+      </FadeInUp>
     </section>
   );
 };

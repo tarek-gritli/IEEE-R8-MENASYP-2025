@@ -6,6 +6,8 @@ import { Calendar, MapPin } from "lucide-react";
 import ActionButton from "../ActionButton";
 import HeroGradient from "../hero/HeroGradient";
 import Link from "next/link";
+import { motion } from "framer-motion";
+import { fadeInUp, staggerContainer } from "@/lib/animations/variants";
 
 const Hero = () => {
   const [daysLeft, setDaysLeft] = useState<number | null>(null);
@@ -32,17 +34,35 @@ const Hero = () => {
       backgroundType="image"
       backgroundSrc="/images/hero/home-hero.jpg"
     >
-      <div className="flex flex-col items-center justify-center h-full">
-        <Image
-          src="/images/logo-squared-white.png"
-          alt="MenaSYP logo white"
-          width={300}
-          height={300}
-        />
-        <h1 className="text-white text-3xl font-bold">
+      <motion.div 
+        className="flex flex-col items-center justify-center h-full"
+        variants={staggerContainer}
+        initial="initial"
+        animate="animate"
+      >
+        <motion.div
+          variants={fadeInUp}
+          transition={{ delay: 0.2 }}
+        >
+          <Image
+            src="/images/logo-squared-white.png"
+            alt="MenaSYP logo white"
+            width={300}
+            height={300}
+          />
+        </motion.div>
+        <motion.h1 
+          className="text-white text-3xl font-bold"
+          variants={fadeInUp}
+          transition={{ delay: 0.4 }}
+        >
           {daysLeft !== null ? `${daysLeft} days left` : "Loading..."}
-        </h1>
-        <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4">
+        </motion.h1>
+        <motion.div 
+          className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4"
+          variants={fadeInUp}
+          transition={{ delay: 0.6 }}
+        >
           <div className="flex items-center">
             <Calendar className="w-5 h-5 mr-2 text-primary100" />
             <span className="text-white font-medium">27-29 August 2025</span>
@@ -51,15 +71,20 @@ const Hero = () => {
             <MapPin className="w-5 h-5 mr-2 text-primary100" />
             <span className="text-white font-medium">Gammarth, Tunisia</span>
           </div>
-        </div>
-        <Link href="/registration">
-          <ActionButton
-            text="Register Now!"
-            className="mt-4"
-            disabled={false}
-          />
-        </Link>
-      </div>
+        </motion.div>
+        <motion.div
+          variants={fadeInUp}
+          transition={{ delay: 0.8 }}
+        >
+          <Link href="/registration">
+            <ActionButton
+              text="Register Now!"
+              className="mt-4"
+              disabled={false}
+            />
+          </Link>
+        </motion.div>
+      </motion.div>
     </HeroGradient>
   );
 };

@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import ActionButton from "../ActionButton";
+import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
 
 export default function About() {
   return (
@@ -8,31 +11,38 @@ export default function About() {
       className="bg-dark flex justify-center items-center py-12 px-4 md:px-6"
     >
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-center">
-        <div className="space-y-4 md:space-y-6 text-white order-2 md:order-1">
-          <h2 className="text-3xl md:text-4xl font-bold">
-            Tunisia: The Gem of the Mediterranean
-          </h2>
+        <SlideInLeft className="space-y-4 md:space-y-6 text-white order-2 md:order-1">
+          <FadeInUp>
+            <h2 className="text-3xl md:text-4xl font-bold">
+              Tunisia: The Gem of the Mediterranean
+            </h2>
+          </FadeInUp>
 
-          <p className="text-base md:text-lg font-medium">
-            There is so much to see and do in each region of Tunisia: a wide
-            variety of landscapes, a coastline spanning 1,250km, studded with
-            islands and archipelagos, a fantastic array of traditions and
-            customs and a rich historical heritage.
-          </p>
+          <FadeInUp>
+            <p className="text-base md:text-lg font-medium">
+              There is so much to see and do in each region of Tunisia: a wide
+              variety of landscapes, a coastline spanning 1,250km, studded with
+              islands and archipelagos, a fantastic array of traditions and
+              customs and a rich historical heritage.
+            </p>
+          </FadeInUp>
 
-          <p className="text-base md:text-lg font-medium">
-            We are delighted to introduce you to these regions by breaking them
-            down into this video.
-          </p>
-          <Link
-            href="https://www.discovertunisia.com/en/"
-            target="_blank"
-            className="pt-2"
-          >
-            <ActionButton text="Discover Tunisia Official Website" />
-          </Link>
-        </div>
-        <div className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
+          <FadeInUp>
+            <p className="text-base md:text-lg font-medium">
+              We are delighted to introduce you to these regions by breaking them
+              down into this video.
+            </p>
+          </FadeInUp>
+          <FadeInUp className="pt-2">
+            <Link
+              href="https://www.discovertunisia.com/en/"
+              target="_blank"
+            >
+              <ActionButton text="Discover Tunisia Official Website" />
+            </Link>
+          </FadeInUp>
+        </SlideInLeft>
+        <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <iframe
             width="560"
             height="315"
@@ -43,7 +53,7 @@ export default function About() {
             allowFullScreen
             className="rounded-3xl max-w-full"
           ></iframe>
-        </div>
+        </SlideInRight>
       </div>
     </section>
   );

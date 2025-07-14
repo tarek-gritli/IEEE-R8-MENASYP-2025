@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import { ChevronDown } from "lucide-react";
 import { currencies } from "@/constants";
 import Image from "next/image";
+import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
 
 const FALLBACK_EXCHANGE_RATES = {
   USD: 1,
@@ -113,93 +114,103 @@ const CurrencyConverter = () => {
   return (
     <section className="bg-dark flex justify-center items-center py-12 px-4 md:px-6">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-center">
-        <div className="space-y-4 md:space-y-6 text-white order-2 md:order-1">
-          <h2 className="text-3xl md:text-4xl font-bold">
-            Say Hi to the Tunisian Dinar 👋
-          </h2>
+        <SlideInLeft className="space-y-4 md:space-y-6 text-white order-2 md:order-1">
+          <FadeInUp>
+            <h2 className="text-3xl md:text-4xl font-bold">
+              Say Hi to the Tunisian Dinar 👋
+            </h2>
+          </FadeInUp>
 
-          <p className="text-base md:text-lg font-medium">
-            The national currency is the Tunisian dinar, denoted by the symbol
-            "دينار" or "DT" (ISO code: TND).
-          </p>
-          <h2 className="text-xl font-bold">Convert your currency</h2>
+          <FadeInUp>
+            <p className="text-base md:text-lg font-medium">
+              The national currency is the Tunisian dinar, denoted by the symbol
+              "دينار" or "DT" (ISO code: TND).
+            </p>
+          </FadeInUp>
+          <FadeInUp>
+            <h2 className="text-xl font-bold">Convert your currency</h2>
+          </FadeInUp>
           {error && (
-            <div className="bg-red-500/20 text-white p-3 rounded-lg mb-4">
-              {error}
-            </div>
+            <FadeInUp>
+              <div className="bg-red-500/20 text-white p-3 rounded-lg mb-4">
+                {error}
+              </div>
+            </FadeInUp>
           )}
-          <div className="flex items-center justify-between gap-4">
-            <div className="relative w-full" ref={fromDropdownRef}>
-              <div
-                className={`bg-transparent border rounded-lg flex items-center overflow-hidden ${
-                  isFromInputFocused
-                    ? "border-2 border-primary100"
-                    : "border border-[#4E3E5A]"
-                }`}
-              >
-                <input
-                  type="number"
-                  min={0}
-                  value={amount}
-                  onChange={(e) =>
-                    setAmount(Number.parseFloat(e.target.value) || 0)
-                  }
-                  onFocus={() => setIsFromInputFocused(true)}
-                  onBlur={() => setIsFromInputFocused(false)}
-                  className="w-1/2 py-3 px-5 text-center text-white font-medium bg-transparent outline-none"
-                />
+          <FadeInUp>
+            <div className="flex items-center justify-between gap-4">
+              <div className="relative w-full" ref={fromDropdownRef}>
                 <div
-                  className="w-1/2 py-3 px-5 text-center text-white font-medium cursor-pointer flex items-center justify-center"
-                  onClick={() => setShowFromDropdown(!showFromDropdown)}
+                  className={`bg-transparent border rounded-lg flex items-center overflow-hidden ${
+                    isFromInputFocused
+                      ? "border-2 border-primary100"
+                      : "border border-[#4E3E5A]"
+                  }`}
                 >
-                  {fromCurrency} <ChevronDown className="ml-1 h-4 w-4" />
+                  <input
+                    type="number"
+                    min={0}
+                    value={amount}
+                    onChange={(e) =>
+                      setAmount(Number.parseFloat(e.target.value) || 0)
+                    }
+                    onFocus={() => setIsFromInputFocused(true)}
+                    onBlur={() => setIsFromInputFocused(false)}
+                    className="w-1/2 py-3 px-5 text-center text-white font-medium bg-transparent outline-none"
+                  />
+                  <div
+                    className="w-1/2 py-3 px-5 text-center text-white font-medium cursor-pointer flex items-center justify-center"
+                    onClick={() => setShowFromDropdown(!showFromDropdown)}
+                  >
+                    {fromCurrency} <ChevronDown className="ml-1 h-4 w-4" />
+                  </div>
                 </div>
+
+                {showFromDropdown && (
+                  <div className="absolute top-full left-0 right-0 mt-1 bg-white rounded-lg shadow-lg z-10 max-h-60 overflow-y-auto">
+                    {currencies.map((currency) => (
+                      <div
+                        key={currency.code}
+                        className="px-4 py-2 hover:bg-gray-100 cursor-pointer text-black"
+                        onClick={() => handleFromCurrencyChange(currency.code)}
+                      >
+                        {currency.code} - {currency.name}
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
 
-              {showFromDropdown && (
-                <div className="absolute top-full left-0 right-0 mt-1 bg-white rounded-lg shadow-lg z-10 max-h-60 overflow-y-auto">
-                  {currencies.map((currency) => (
-                    <div
-                      key={currency.code}
-                      className="px-4 py-2 hover:bg-gray-100 cursor-pointer text-black"
-                      onClick={() => handleFromCurrencyChange(currency.code)}
-                    >
-                      {currency.code} - {currency.name}
-                    </div>
-                  ))}
-                </div>
-              )}
-            </div>
+              <div className="flex items-center justify-center">
+                <span className="text-primary100 font-bold">=</span>
+              </div>
 
-            <div className="flex items-center justify-center">
-              <span className="text-primary100 font-bold">=</span>
-            </div>
-
-            <div className="relative w-full">
-              <div
-                className={`bg-transparent rounded-lg flex items-center overflow-hidden ${
-                  isToInputFocused
-                    ? "border-2 border-primary100"
-                    : "border border-[#4E3E5A]"
-                }`}
-              >
-                <input
-                  type="number"
-                  min={0}
-                  value={convertedAmount}
-                  readOnly
-                  onFocus={() => setIsToInputFocused(true)}
-                  onBlur={() => setIsToInputFocused(false)}
-                  className="w-1/2 py-3 px-5 text-center text-white font-medium bg-transparent outline-none"
-                />
-                <div className="w-1/2 py-3 px-5 text-center text-white font-medium flex items-center justify-center">
-                  TND
+              <div className="relative w-full">
+                <div
+                  className={`bg-transparent rounded-lg flex items-center overflow-hidden ${
+                    isToInputFocused
+                      ? "border-2 border-primary100"
+                      : "border border-[#4E3E5A]"
+                  }`}
+                >
+                  <input
+                    type="number"
+                    min={0}
+                    value={convertedAmount}
+                    readOnly
+                    onFocus={() => setIsToInputFocused(true)}
+                    onBlur={() => setIsToInputFocused(false)}
+                    className="w-1/2 py-3 px-5 text-center text-white font-medium bg-transparent outline-none"
+                  />
+                  <div className="w-1/2 py-3 px-5 text-center text-white font-medium flex items-center justify-center">
+                    TND
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
+          </FadeInUp>
+        </SlideInLeft>
+        <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
             src="/images/tunisian-dinar-pattern.png"
             alt="Tunisian Dinar Pattern"
@@ -207,7 +218,7 @@ const CurrencyConverter = () => {
             height={400}
             className="max-w-full h-auto"
           />
-        </div>
+        </SlideInRight>
       </div>
     </section>
   );

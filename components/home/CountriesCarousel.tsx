@@ -1,16 +1,64 @@
+"use client";
+
 import { CarouselItem } from "../ui/carousel";
 import Image from "next/image";
 import { countries } from "@/constants";
 import CarouselComponent from "../CarouselComponent";
+import { motion } from "framer-motion";
+import { staggerContainer, fadeInUp } from "@/lib/animations/variants";
 
 const CountriesCarousel = () => {
+  const containerVariants = {
+    ...staggerContainer,
+    initial: { opacity: 0 },
+    animate: {
+      opacity: 1,
+      ...staggerContainer.animate
+    }
+  };
+
+  const itemVariants = {
+    ...fadeInUp,
+    initial: {
+      ...fadeInUp.initial,
+      y: 20,
+      scale: 0.8
+    },
+    animate: {
+      ...fadeInUp.animate,
+      scale: 1,
+      transition: {
+        type: "spring" as const,
+        stiffness: 100,
+        damping: 10,
+        duration: 0.6
+      }
+    }
+  };
+
   return (
-    <div className="w-full max-w-6xl px-2 sm:px-4 relative carousel-container">
+    <motion.div 
+      className="w-full max-w-6xl px-2 sm:px-4 relative carousel-container"
+      initial="initial"
+      whileInView="animate"
+      viewport={{ once: true, amount: 0.2 }}
+      variants={containerVariants}
+    >
       {/* left gradient */}
-      <div className="carousel-edge-fade-left hidden sm:block"></div>
+      <motion.div 
+        className="carousel-edge-fade-left hidden sm:block"
+        initial={{ opacity: 0, x: -20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 0.5, duration: 0.5 }}
+      ></motion.div>
 
       {/* right gradient */}
-      <div className="carousel-edge-fade-right hidden sm:block"></div>
+      <motion.div 
+        className="carousel-edge-fade-right hidden sm:block"
+        initial={{ opacity: 0, x: 20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 0.5, duration: 0.5 }}
+      ></motion.div>
 
       <CarouselComponent>
         {countries.map((country, index) => (
@@ -18,25 +66,56 @@ const CountriesCarousel = () => {
             key={`country-${index}`}
             className="pl-2 sm:pl-4 basis-1/2 sm:basis-1/3 md:basis-1/4 lg:basis-1/5"
           >
-            <div className="flex flex-col justify-center items-center p-2 sm:p-4 group hover:scale-105 transition-transform duration-300">
-              <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 mb-2 sm:mb-4 flex items-center justify-center relative">
-                <div className="absolute inset-0 bg-primary-500/10 rounded-full group-hover:bg-primary-500/20 transition-all duration-300"></div>
-                <Image
-                  src={country.image}
-                  alt={country.name}
-                  width={128}
-                  height={128}
-                  className="w-full h-full object-contain p-2 group-hover:scale-110 transition-transform duration-300"
-                />
-              </div>
-              <h2 className="text-white text-center text-sm sm:text-base md:text-lg lg:text-xl font-semibold group-hover:text-primary-400 transition-colors duration-300">
+            <motion.div 
+              className="flex flex-col justify-center items-center p-2 sm:p-4 group"
+              variants={itemVariants}
+              whileHover={{ 
+                scale: 1.05,
+                transition: { type: "spring" as const, stiffness: 300, damping: 20 }
+              }}
+              whileTap={{ scale: 0.95 }}
+            >
+              <motion.div 
+                className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 mb-2 sm:mb-4 flex items-center justify-center relative"
+                whileHover={{ rotate: 5 }}
+                transition={{ type: "spring" as const, stiffness: 200 }}
+              >
+                <motion.div 
+                  className="absolute inset-0 bg-primary-500/10 rounded-full"
+                  whileHover={{ 
+                    backgroundColor: "rgba(var(--primary-500), 0.2)",
+                    scale: 1.1
+                  }}
+                  transition={{ duration: 0.3 }}
+                ></motion.div>
+                <motion.div
+                  whileHover={{ scale: 1.1 }}
+                  transition={{ type: "spring" as const, stiffness: 200 }}
+                >
+                  <Image
+                    src={country.image}
+                    alt={country.name}
+                    width={128}
+                    height={128}
+                    className="w-full h-full object-contain p-2"
+                  />
+                </motion.div>
+              </motion.div>
+              <motion.h2 
+                className="text-white text-center text-sm sm:text-base md:text-lg lg:text-xl font-semibold"
+                whileHover={{ 
+                  color: "rgb(var(--primary-400))",
+                  scale: 1.05
+                }}
+                transition={{ duration: 0.2 }}
+              >
                 {country.name}
-              </h2>
-            </div>
+              </motion.h2>
+            </motion.div>
           </CarouselItem>
         ))}
       </CarouselComponent>
-    </div>
+    </motion.div>
   );
 };
 

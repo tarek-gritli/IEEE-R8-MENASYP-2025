@@ -1,9 +1,38 @@
+"use client";
+
 import { eligibleCountries } from "@/constants";
 import Section from "../Section";
 import { count } from "console";
 import Image from "next/image";
+import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
+import { motion } from "framer-motion";
 
 export default function VisaApplication() {
+  const staggerContainer = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1,
+        delayChildren: 0.2,
+      }
+    }
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        type: "spring" as const,
+        stiffness: 100,
+        damping: 10,
+        duration: 0.6
+      }
+    }
+  };
+
   return (
     <Section
       title="How to Apply for a Tunisian Visa"
@@ -11,28 +40,41 @@ export default function VisaApplication() {
     >
       <div className="flex flex-wrap justify-center gap-6 w-full">
         {/* Option 1: Visa on Arrival */}
-        <div className="w-full lg:w-5/12 border-2 border-primary100 rounded-lg shadow-lg overflow-hidden">
+        <SlideInLeft className="w-full lg:w-5/12 border-2 border-primary100 rounded-lg shadow-lg overflow-hidden">
           <div className="bg-primary100 text-white p-4">
             <h2 className="text-xl font-bold">Option 1: Visa on Arrival</h2>
           </div>
 
           <div className="p-6">
-            <div className="border-l-4 border-primary100 pl-4 mb-6">
-              <p className="text-white">
-                Some nationalities can obtain a visa upon arrival at
-                Tunis-Carthage Airport or other entry points. Always check
-                eligibility before traveling.
-              </p>
-            </div>
+            <FadeInUp>
+              <div className="border-l-4 border-primary100 pl-4 mb-6">
+                <p className="text-white">
+                  Some nationalities can obtain a visa upon arrival at
+                  Tunis-Carthage Airport or other entry points. Always check
+                  eligibility before traveling.
+                </p>
+              </div>
+            </FadeInUp>
 
-            <h3 className="font-bold text-lg text-white mb-3">
-              Eligible Countries Include:
-            </h3>
-            <div className="flex flex-wrap gap-2 mb-6">
+            <FadeInUp>
+              <h3 className="font-bold text-lg text-white mb-3">
+                Eligible Countries Include:
+              </h3>
+            </FadeInUp>
+            <motion.div 
+              className="flex flex-wrap gap-2 mb-6"
+              variants={staggerContainer}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.3 }}
+            >
               {eligibleCountries.map((country, index) => (
-                <div
+                <motion.div
                   key={country.name + index + "flag"}
                   className="flex items-center bg-gray-100 rounded-full px-4 py-2"
+                  variants={itemVariants}
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
                 >
                   <Image
                     src={country.image}
@@ -42,20 +84,34 @@ export default function VisaApplication() {
                     width={35}
                   />
                   <span>{country.name}</span>
-                </div>
+                </motion.div>
               ))}
 
-              <div className="flex items-center bg-gray-100 rounded-full px-4 py-2">
+              <motion.div 
+                className="flex items-center bg-gray-100 rounded-full px-4 py-2"
+                variants={itemVariants}
+              >
                 <span>And others...</span>
-              </div>
-            </div>
+              </motion.div>
+            </motion.div>
 
-            <h3 className="font-bold text-lg text-white mb-3">
-              Required Documents
-            </h3>
+            <FadeInUp>
+              <h3 className="font-bold text-lg text-white mb-3">
+                Required Documents
+              </h3>
+            </FadeInUp>
 
-            <div className="space-y-4">
-              <div className="flex items-start border-l-4 border-primary100 pl-4 py-2">
+            <motion.div 
+              className="space-y-4"
+              variants={staggerContainer}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.3 }}
+            >
+              <motion.div 
+                className="flex items-start border-l-4 border-primary100 pl-4 py-2"
+                variants={itemVariants}
+              >
                 <div className="mr-4 bg-blue-100 p-2 rounded">
                   <span className="text-2xl">🛂</span>
                 </div>
@@ -65,9 +121,12 @@ export default function VisaApplication() {
                     Valid for at least 6 months beyond your stay
                   </p>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex items-start border-l-4 border-primary100 pl-4 py-2">
+              <motion.div 
+                className="flex items-start border-l-4 border-primary100 pl-4 py-2"
+                variants={itemVariants}
+              >
                 <div className="mr-4 bg-blue-100 p-2 rounded">
                   <span className="text-2xl">🎫</span>
                 </div>
@@ -77,9 +136,12 @@ export default function VisaApplication() {
                     Confirmed flight reservation showing departure
                   </p>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex items-start border-l-4 border-primary100 pl-4 py-2">
+              <motion.div 
+                className="flex items-start border-l-4 border-primary100 pl-4 py-2"
+                variants={itemVariants}
+              >
                 <div className="mr-4 bg-blue-100 p-2 rounded">
                   <span className="text-2xl">🏨</span>
                 </div>
@@ -89,9 +151,12 @@ export default function VisaApplication() {
                     Proof of accommodation for your entire stay
                   </p>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex items-start border-l-4 border-primary100 pl-4 py-2">
+              <motion.div 
+                className="flex items-start border-l-4 border-primary100 pl-4 py-2"
+                variants={itemVariants}
+              >
                 <div className="mr-4 bg-blue-100 p-2 rounded">
                   <span className="text-2xl">💰</span>
                 </div>
@@ -103,32 +168,45 @@ export default function VisaApplication() {
                     Cash or bank statements showing financial capability
                   </p>
                 </div>
-              </div>
-            </div>
+              </motion.div>
+            </motion.div>
           </div>
-        </div>
+        </SlideInLeft>
 
         {/* Option 2: Embassy Application */}
-        <div className="w-full lg:w-5/12 border-2 border-primary100 rounded-lg shadow-lg overflow-hidden">
+        <SlideInRight className="w-full lg:w-5/12 border-2 border-primary100 rounded-lg shadow-lg overflow-hidden">
           <div className="bg-primary100 text-white p-4">
             <h2 className="text-xl font-bold">Option 2: Embassy Application</h2>
           </div>
 
           <div className="p-6">
-            <div className="border-l-4 border-primary100 pl-4 mb-6">
-              <p className="text-white">
-                If your country is not eligible for visa-free or visa-on-arrival
-                entry, you must apply in advance through a Tunisian embassy or
-                consulate.
-              </p>
-            </div>
+            <FadeInUp>
+              <div className="border-l-4 border-primary100 pl-4 mb-6">
+                <p className="text-white">
+                  If your country is not eligible for visa-free or visa-on-arrival
+                  entry, you must apply in advance through a Tunisian embassy or
+                  consulate.
+                </p>
+              </div>
+            </FadeInUp>
 
-            <h3 className="font-bold text-lg text-white mb-3">
-              Application Process
-            </h3>
+            <FadeInUp>
+              <h3 className="font-bold text-lg text-white mb-3">
+                Application Process
+              </h3>
+            </FadeInUp>
 
-            <div className="space-y-6">
-              <div className="flex">
+            <motion.div 
+              className="space-y-6"
+              variants={staggerContainer}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.3 }}
+            >
+              <motion.div 
+                className="flex"
+                variants={itemVariants}
+              >
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     1
@@ -143,9 +221,12 @@ export default function VisaApplication() {
                     Locate your nearest Tunisian diplomatic mission
                   </p>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex">
+              <motion.div 
+                className="flex"
+                variants={itemVariants}
+              >
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     2
@@ -167,9 +248,12 @@ export default function VisaApplication() {
                     <li>Bank statements (proof of funds)</li>
                   </ul>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex">
+              <motion.div 
+                className="flex"
+                variants={itemVariants}
+              >
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     3
@@ -184,9 +268,12 @@ export default function VisaApplication() {
                     Apply in person or by mail depending on embassy requirements
                   </p>
                 </div>
-              </div>
+              </motion.div>
 
-              <div className="flex">
+              <motion.div 
+                className="flex"
+                variants={itemVariants}
+              >
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     4
@@ -201,10 +288,10 @@ export default function VisaApplication() {
                     Visa fees vary by nationality and visa type
                   </p>
                 </div>
-              </div>
-            </div>
+              </motion.div>
+            </motion.div>
           </div>
-        </div>
+        </SlideInRight>
       </div>
     </Section>
   );
