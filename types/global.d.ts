@@ -9,6 +9,7 @@ interface Contributor {
   title: string;
   imageSrc: string;
   altText: string;
+  website?: string;
 }
 
 interface NavbarLink {
