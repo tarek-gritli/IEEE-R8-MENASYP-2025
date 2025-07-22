@@ -5,7 +5,7 @@ const Hero = () => {
   return (
     <HeroGradient
       backgroundType="image"
-      backgroundSrc="/images/hero/visa-hero.png"
+      backgroundSrc="https://res.cloudinary.com/dndykifci/image/upload/v1753199469/visa-hero_etwk0m.png"
     >
       <HeroText
         imgSrc="/images/globe-logo.png"

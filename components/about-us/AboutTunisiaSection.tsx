@@ -3,7 +3,11 @@
 import Image from "next/image";
 import ActionButton from "../ActionButton";
 import Link from "next/link";
-import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
+import {
+  SlideInLeft,
+  SlideInRight,
+  FadeInUp,
+} from "@/lib/animations/components";
 
 const AboutTunisiaSection = () => {
   return (
@@ -21,8 +25,9 @@ const AboutTunisiaSection = () => {
               IEEE Tunisia Section aims to spread IEEE Activities to all corners
               of the country through educational and technical activities,
               networking opportunities, and to develop technology and its
-              applications for humanitarian goals. The section supports chapters,
-              special interest groups, student activities and student awards.
+              applications for humanitarian goals. The section supports
+              chapters, special interest groups, student activities and student
+              awards.
             </p>
           </FadeInUp>
           <FadeInUp className="pt-2">
@@ -33,7 +38,7 @@ const AboutTunisiaSection = () => {
         </SlideInLeft>
         <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
-            src="/images/ieee-partners/ieee-tunisia-section-pattern.png"
+            src="https://res.cloudinary.com/dndykifci/image/upload/v1753200134/ieee-tunisia-section-pattern_o2iroq.png"
             alt="IEEE Tunisia Section logo"
             width={400}
             height={400}

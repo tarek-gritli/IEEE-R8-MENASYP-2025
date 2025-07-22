@@ -3,7 +3,11 @@
 import Image from "next/image";
 import ActionButton from "../ActionButton";
 import Link from "next/link";
-import { FadeInUp, SlideInLeft, SlideInRight } from "@/lib/animations/components";
+import {
+  FadeInUp,
+  SlideInLeft,
+  SlideInRight,
+} from "@/lib/animations/components";
 
 export default function AboutSection() {
   return (
@@ -47,7 +51,7 @@ export default function AboutSection() {
         </SlideInLeft>
         <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
-            src="/images/menasyp-stacked.png"
+            src="https://res.cloudinary.com/dndykifci/image/upload/v1753194636/menasyp-stacked_bw3qs9.png"
             alt="Stacked IEEE images"
             width={800}
             height={400}

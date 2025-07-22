@@ -5,10 +5,10 @@ const Hero = () => {
   return (
     <HeroGradient
       backgroundType="video"
-      backgroundSrc="/videos/tunisia-video.mp4"
+      backgroundSrc="https://res.cloudinary.com/dndykifci/video/upload/v1753193932/tunisia-video_g8wzuh.mp4"
     >
       <HeroText
-        imgSrc="/images/countries/tunisia.png"
+        imgSrc="https://cdn.countryflags.com/thumbs/tunisia/flag-400.png"
         altText="Tunisia logo"
         imgDim={100}
         title="Tunisia"

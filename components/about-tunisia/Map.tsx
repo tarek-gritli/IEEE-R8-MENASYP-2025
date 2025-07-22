@@ -3,7 +3,11 @@
 import Image from "next/image";
 import ActionButton from "../ActionButton";
 import Link from "next/link";
-import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
+import {
+  SlideInLeft,
+  SlideInRight,
+  FadeInUp,
+} from "@/lib/animations/components";
 
 const Map = () => {
   return (
@@ -35,7 +39,7 @@ const Map = () => {
         </SlideInLeft>
         <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
-            src="/images/tunisia-map.jpg"
+            src="https://res.cloudinary.com/dndykifci/image/upload/v1753194634/tunisia-map_ajec6u.jpg"
             alt="Tunisia Map"
             width={600}
             height={400}

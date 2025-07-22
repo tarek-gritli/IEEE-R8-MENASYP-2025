@@ -32,18 +32,15 @@ const Hero = () => {
   return (
     <HeroGradient
       backgroundType="image"
-      backgroundSrc="/images/hero/home-hero.jpg"
+      backgroundSrc="https://res.cloudinary.com/dndykifci/image/upload/v1753199476/home-hero_syfbmo.jpg"
     >
-      <motion.div 
+      <motion.div
         className="flex flex-col items-center justify-center h-full"
         variants={staggerContainer}
         initial="initial"
         animate="animate"
       >
-        <motion.div
-          variants={fadeInUp}
-          transition={{ delay: 0.2 }}
-        >
+        <motion.div variants={fadeInUp} transition={{ delay: 0.2 }}>
           <Image
             src="/images/logo-squared-white.png"
             alt="MenaSYP logo white"
@@ -51,14 +48,14 @@ const Hero = () => {
             height={300}
           />
         </motion.div>
-        <motion.h1 
+        <motion.h1
           className="text-white text-3xl font-bold"
           variants={fadeInUp}
           transition={{ delay: 0.4 }}
         >
           {daysLeft !== null ? `${daysLeft} days left` : "Loading..."}
         </motion.h1>
-        <motion.div 
+        <motion.div
           className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4"
           variants={fadeInUp}
           transition={{ delay: 0.6 }}
@@ -72,10 +69,7 @@ const Hero = () => {
             <span className="text-white font-medium">Gammarth, Tunisia</span>
           </div>
         </motion.div>
-        <motion.div
-          variants={fadeInUp}
-          transition={{ delay: 0.8 }}
-        >
+        <motion.div variants={fadeInUp} transition={{ delay: 0.8 }}>
           <Link href="/registration">
             <ActionButton
               text="Register Now!"

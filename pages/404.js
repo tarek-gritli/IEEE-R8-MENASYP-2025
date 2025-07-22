@@ -74,7 +74,7 @@ export default function Custom404() {
             inset: 0,
             backgroundImage: `linear-gradient(180deg, rgba(0, 0, 0, 0) 20%, rgba(44, 28, 56, 1) 100%),
                               linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.5) 100%),
-                              url('/images/hero/home-hero.jpg')`,
+                              url('https://res.cloudinary.com/dndykifci/image/upload/v1753199476/home-hero_syfbmo.jpg')`,
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundRepeat: "no-repeat",

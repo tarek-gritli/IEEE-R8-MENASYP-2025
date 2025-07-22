@@ -18,7 +18,7 @@ const Hero = () => {
   return (
     <HeroGradient
       backgroundType="image"
-      backgroundSrc="/images/hero/home-hero.jpg"
+      backgroundSrc="https://res.cloudinary.com/dndykifci/image/upload/v1753199476/home-hero_syfbmo.jpg"
     >
       <div className="flex flex-col items-center justify-center h-full">
         <Image

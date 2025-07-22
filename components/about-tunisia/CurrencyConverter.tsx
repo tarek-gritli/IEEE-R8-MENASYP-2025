@@ -212,7 +212,7 @@ const CurrencyConverter = () => {
         </SlideInLeft>
         <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
-            src="/images/tunisian-dinar-pattern.png"
+            src="https://res.cloudinary.com/dndykifci/image/upload/v1753194634/tunisian-dinar-pattern_xyjj2q.png"
             alt="Tunisian Dinar Pattern"
             width={600}
             height={400}

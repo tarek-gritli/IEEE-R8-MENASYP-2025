@@ -3,7 +3,11 @@
 import Image from "next/image";
 import ActionButton from "../ActionButton";
 import Link from "next/link";
-import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
+import {
+  SlideInLeft,
+  SlideInRight,
+  FadeInUp,
+} from "@/lib/animations/components";
 
 export default function AboutStudentBranch() {
   return (
@@ -18,9 +22,9 @@ export default function AboutStudentBranch() {
 
           <FadeInUp>
             <p className="text-base md:text-lg font-medium">
-              One of the largest IEEE communities in region 8, founded in 2013 at
-              the institute of applied sciences and technologies and counting now
-              more than 500 active members.
+              One of the largest IEEE communities in region 8, founded in 2013
+              at the institute of applied sciences and technologies and counting
+              now more than 500 active members.
             </p>
           </FadeInUp>
 
@@ -28,8 +32,8 @@ export default function AboutStudentBranch() {
             <p className="text-base md:text-lg font-medium">
               Our student branch counts 6 technical chapters and one affinity
               group and has successfully organized more than 160 events
-              (congresses, conferences, 24h challenges, workshops, competitions…)
-              in various domains
+              (congresses, conferences, 24h challenges, workshops,
+              competitions…) in various domains
             </p>
           </FadeInUp>
           <FadeInUp className="pt-2">
@@ -40,7 +44,7 @@ export default function AboutStudentBranch() {
         </SlideInLeft>
         <SlideInRight className="flex justify-center order-1 md:order-2 mb-8 md:mb-0">
           <Image
-            src="/images/ieee-sb-stacked.png?v=2"
+            src="https://res.cloudinary.com/dndykifci/image/upload/v1753194635/ieee-sb-stacked_yirnvf.png"
             alt="Stacked IEEE images"
             width={800}
             height={400}

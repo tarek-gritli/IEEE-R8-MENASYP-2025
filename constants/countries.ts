@@ -1,55 +1,55 @@
 export const countries: Country[] = [
   {
     name: "Tunisia",
-    image: "/images/countries/tunisia.png",
+    image: "https://cdn.countryflags.com/thumbs/tunisia/flag-400.png",
   },
   {
     name: "Algeria",
-    image: "/images/countries/algeria.png",
+    image: "https://cdn.countryflags.com/thumbs/algeria/flag-400.png",
   },
   {
     name: "Morocco",
-    image: "/images/countries/morocco.png",
+    image: "https://cdn.countryflags.com/thumbs/morocco/flag-400.png",
   },
   {
     name: "Egypt",
-    image: "/images/countries/egypt.png",
+    image: "https://cdn.countryflags.com/thumbs/egypt/flag-400.png",
   },
   {
     name: "Jordan",
-    image: "/images/countries/jordan.png",
+    image: "https://cdn.countryflags.com/thumbs/jordan/flag-400.png",
   },
   {
     name: "Saudi Arabia",
-    image: "/images/countries/saudi-arabia.png",
+    image: "https://cdn.countryflags.com/thumbs/saudi-arabia/flag-400.png",
   },
   {
     name: "Palestine",
-    image: "/images/countries/palestine.png",
+    image: "https://cdn.countryflags.com/thumbs/palestine/flag-400.png",
   },
   {
     name: "Lebanon",
-    image: "/images/countries/lebanon.png",
+    image: "https://cdn.countryflags.com/thumbs/lebanon/flag-400.png",
   },
   {
     name: "Iraq",
-    image: "/images/countries/iraq.png",
+    image: "https://cdn.countryflags.com/thumbs/iraq/flag-400.png",
   },
   {
     name: "Oman",
-    image: "/images/countries/oman.png",
+    image: "https://cdn.countryflags.com/thumbs/oman/flag-400.png",
   },
   {
     name: "Kuwait",
-    image: "/images/countries/kuwait.png",
+    image: "https://cdn.countryflags.com/thumbs/kuwait/flag-400.png",
   },
   {
     name: "Bahrain",
-    image: "/images/countries/bahrain.png",
+    image: "https://cdn.countryflags.com/thumbs/bahrain/flag-400.png",
   },
   {
     name: "Qatar",
-    image: "/images/countries/qatar.png",
+    image: "https://cdn.countryflags.com/thumbs/qatar/flag-400.png",
   },
   {
     name: "United Arab Emirates",
@@ -57,14 +57,14 @@ export const countries: Country[] = [
   },
   {
     name: "Iran",
-    image: "/images/countries/iran.png",
+    image: "https://cdn.countryflags.com/thumbs/iran/flag-400.png",
   },
   {
     name: "Libya",
-    image: "/images/countries/libya.png",
+    image: "https://cdn.countryflags.com/thumbs/libya/flag-400.png",
   },
   {
     name: "Yemen",
-    image: "/images/countries/yemen.png",
+    image: "https://cdn.countryflags.com/thumbs/yemen/flag-400.png",
   },
 ];

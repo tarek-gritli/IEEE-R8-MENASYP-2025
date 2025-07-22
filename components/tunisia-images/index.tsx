@@ -13,7 +13,7 @@ const TunisiaImages = ({ isHomePage }: { isHomePage: boolean }) => {
         <FadeInUp>
           <div className="w-full h-64 sm:h-72 md:h-80 lg:h-[25rem] relative">
             <Image
-              src="/images/sneak-peak-1.jpg"
+              src="https://res.cloudinary.com/dndykifci/image/upload/v1753194634/sneak-peak-1_btqrkk.jpg"
               alt="Bizerte port"
               fill
               className="object-cover tunisia-image-border"
@@ -32,7 +32,7 @@ const TunisiaImages = ({ isHomePage }: { isHomePage: boolean }) => {
           <SlideInLeft>
             <div className="relative h-64 sm:h-48 md:h-56 lg:h-72 overflow-hidden">
               <Image
-                src="/images/sneak-peak-2.png"
+                src="https://res.cloudinary.com/dndykifci/image/upload/v1753194635/sneak-peak-2_b5fxrd.png"
                 alt="Eljemm Colosseum in Tunisia"
                 fill
                 className="object-cover tunisia-image-border"
@@ -46,7 +46,7 @@ const TunisiaImages = ({ isHomePage }: { isHomePage: boolean }) => {
                 <div className="flex flex-col items-center justify-center text-white text-center gap-2 relative w-full h-full p-4">
                   <ScaleIn>
                     <Image
-                      src="/images/countries/tunisia.png"
+                      src="https://cdn.countryflags.com/thumbs/tunisia/flag-400.png"
                       alt="Tunisia flag symbol"
                       width={120}
                       height={80}
@@ -80,7 +80,7 @@ const TunisiaImages = ({ isHomePage }: { isHomePage: boolean }) => {
           <SlideInRight>
             <div className="relative h-64 sm:h-48 md:h-56 lg:h-72 overflow-hidden">
               <Image
-                src="/images/sneak-peak-3.webp"
+                src="https://res.cloudinary.com/dndykifci/image/upload/v1753194634/sneak-peak-3_e4yack.webp"
                 alt="Ancient ruins with columns in Tunisia"
                 fill
                 className="object-cover tunisia-image-border"
@@ -92,7 +92,7 @@ const TunisiaImages = ({ isHomePage }: { isHomePage: boolean }) => {
         <FadeInUp>
           <div className="w-full h-64 sm:h-72 md:h-80 lg:h-[25rem] relative overflow-hidden">
             <Image
-              src="/images/sneak-peak-4.png"
+              src="https://res.cloudinary.com/dndykifci/image/upload/v1753194635/sneak-peak-4_sh1zha.png"
               alt="Aerial view of Sousse in Tunisia"
               fill
               className="object-cover tunisia-image-border"
