@@ -7,11 +7,11 @@ export const contributors: Contributor[] = [
     website: "https://ieeer8.org/",
   },
   {
-    title: "IEEE YP R8",
+    title: "IEEE R8 YP",
     imageSrc:
       "https://res.cloudinary.com/dndykifci/image/upload/v1753200122/yp-pattern_orob04.png",
     altText: "IEEE Young Professionals Region 8 logo",
-    website: "https://yp.ieee.org/",
+    website: "https://ieeer8.org/category/member-activities/yp/",
   },
   {
     title: "IEEE R8 Sac",

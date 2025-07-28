@@ -44,20 +44,50 @@ export default function Sponsors() {
     >
       <div className="max-w-6xl mx-auto px-4">
         <motion.div
-          className="grid grid-cols-3 gap-6 sm:gap-8"
+          className="space-y-8 sm:space-y-12 flex flex-col items-center"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          {sponsors.map((sponsor, index) => (
-            <ClickableLogo
-              key={`sponsor-${index}`}
-              contributor={sponsor}
-              index={index}
-              itemVariants={itemVariants}
-            />
-          ))}
+          {/* First row - First 2 sponsors (Large) */}
+          <div className="flex justify-center gap-8 sm:gap-12 md:gap-16">
+            {sponsors.slice(0, 2).map((sponsor, index) => (
+              <ClickableLogo
+                key={`sponsor-${index}`}
+                contributor={sponsor}
+                index={index}
+                itemVariants={itemVariants}
+                size="large"
+              />
+            ))}
+          </div>
+
+          {/* Second row - Next 3 sponsors (Medium) */}
+          <div className="flex justify-center gap-6 sm:gap-8 md:gap-12">
+            {sponsors.slice(2, 5).map((sponsor, index) => (
+              <ClickableLogo
+                key={`sponsor-${index + 2}`}
+                contributor={sponsor}
+                index={index + 2}
+                itemVariants={itemVariants}
+                size="medium"
+              />
+            ))}
+          </div>
+
+          {/* Third row - Last 2 sponsors (Small) */}
+          <div className="flex justify-center gap-6 sm:gap-8">
+            {sponsors.slice(5, 7).map((sponsor, index) => (
+              <ClickableLogo
+                key={`sponsor-${index + 5}`}
+                contributor={sponsor}
+                index={index + 5}
+                itemVariants={itemVariants}
+                size="small"
+              />
+            ))}
+          </div>
         </motion.div>
       </div>
     </Section>
