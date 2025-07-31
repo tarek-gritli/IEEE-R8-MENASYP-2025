@@ -1,6 +1,6 @@
 "use client";
 
-import { contributors } from "@/constants";
+import { contributors } from "@/data";
 import Section from "./Section";
 import ClickableLogo from "./ClickableLogo";
 import { motion } from "framer-motion";

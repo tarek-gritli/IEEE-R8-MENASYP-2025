@@ -1,7 +1,7 @@
 "use client";
 
 import Section from "../Section";
-import { specialDuration } from "@/constants";
+import { specialDuration } from "@/data";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
@@ -13,8 +13,8 @@ export default function SpecialDuration() {
       transition: {
         staggerChildren: 0.1,
         delayChildren: 0.2,
-      }
-    }
+      },
+    },
   };
 
   const flagVariants = {
@@ -27,9 +27,9 @@ export default function SpecialDuration() {
         type: "spring" as const,
         stiffness: 120,
         damping: 12,
-        duration: 0.6
-      }
-    }
+        duration: 0.6,
+      },
+    },
   };
 
   return (
@@ -37,7 +37,7 @@ export default function SpecialDuration() {
       title="Special Duration Cases"
       className="flex flex-col items-center"
     >
-      <motion.div 
+      <motion.div
         className="flex flex-wrap justify-center gap-6 max-w-6xl"
         variants={staggerContainer}
         initial="hidden"
@@ -45,13 +45,13 @@ export default function SpecialDuration() {
         viewport={{ once: true, amount: 0.2 }}
       >
         {specialDuration.map((country, index) => (
-          <motion.div 
-            key={index} 
+          <motion.div
+            key={index}
             className="flex flex-col items-center group"
             variants={flagVariants}
-            whileHover={{ 
+            whileHover={{
               scale: 1.1,
-              transition: { type: "spring", stiffness: 300, damping: 20 }
+              transition: { type: "spring", stiffness: 300, damping: 20 },
             }}
           >
             <div className="relative w-24 h-16 rounded-md overflow-hidden">

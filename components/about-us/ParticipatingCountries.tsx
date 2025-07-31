@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Section from "../Section";
-import { countries } from "@/constants";
+import { countries } from "@/data";
 import { motion } from "framer-motion";
 
 const ParticipatingCountries = () => {
@@ -13,8 +13,8 @@ const ParticipatingCountries = () => {
       transition: {
         staggerChildren: 0.1,
         delayChildren: 0.2,
-      }
-    }
+      },
+    },
   };
 
   const countryVariants = {
@@ -27,9 +27,9 @@ const ParticipatingCountries = () => {
         type: "spring" as const,
         stiffness: 120,
         damping: 12,
-        duration: 0.6
-      }
-    }
+        duration: 0.6,
+      },
+    },
   };
 
   return (
@@ -38,7 +38,7 @@ const ParticipatingCountries = () => {
       description="17 Countries of the MENA Region"
       className="flex items-center justify-center"
     >
-      <motion.div 
+      <motion.div
         className="flex flex-wrap justify-center gap-12 items-center max-w-5xl"
         variants={staggerContainer}
         initial="hidden"
@@ -46,13 +46,13 @@ const ParticipatingCountries = () => {
         viewport={{ once: true, amount: 0.2 }}
       >
         {countries.map((country, index) => (
-          <motion.div 
-            key={index} 
+          <motion.div
+            key={index}
             className="flex flex-col items-center group"
             variants={countryVariants}
-            whileHover={{ 
+            whileHover={{
               scale: 1.1,
-              transition: { type: "spring", stiffness: 300, damping: 20 }
+              transition: { type: "spring", stiffness: 300, damping: 20 },
             }}
           >
             <div className="relative w-32 h-20 rounded-md overflow-hidden">

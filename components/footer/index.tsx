@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
-import { navbarLinks } from "@/constants";
+import { navbarLinks } from "@/data";
 import NavLink from "../navbar/NavLink";
 
 const Footer = () => {

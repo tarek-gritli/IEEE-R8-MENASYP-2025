@@ -2,9 +2,13 @@
 
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown } from "lucide-react";
-import { currencies } from "@/constants";
+import { currencies } from "@/data";
 import Image from "next/image";
-import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
+import {
+  SlideInLeft,
+  SlideInRight,
+  FadeInUp,
+} from "@/lib/animations/components";
 
 const FALLBACK_EXCHANGE_RATES = {
   USD: 1,

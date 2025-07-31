@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { navbarLinks } from "@/constants";
+import { navbarLinks } from "@/data";
 import { usePathname } from "next/navigation";
 import NavLink from "./NavLink";
 import ActionButton from "../ActionButton";

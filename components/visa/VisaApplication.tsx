@@ -1,10 +1,14 @@
 "use client";
 
-import { eligibleCountries } from "@/constants";
+import { eligibleCountries } from "@/data";
 import Section from "../Section";
 import { count } from "console";
 import Image from "next/image";
-import { SlideInLeft, SlideInRight, FadeInUp } from "@/lib/animations/components";
+import {
+  SlideInLeft,
+  SlideInRight,
+  FadeInUp,
+} from "@/lib/animations/components";
 import { motion } from "framer-motion";
 
 export default function VisaApplication() {
@@ -15,8 +19,8 @@ export default function VisaApplication() {
       transition: {
         staggerChildren: 0.1,
         delayChildren: 0.2,
-      }
-    }
+      },
+    },
   };
 
   const itemVariants = {
@@ -28,9 +32,9 @@ export default function VisaApplication() {
         type: "spring" as const,
         stiffness: 100,
         damping: 10,
-        duration: 0.6
-      }
-    }
+        duration: 0.6,
+      },
+    },
   };
 
   return (
@@ -61,7 +65,7 @@ export default function VisaApplication() {
                 Eligible Countries Include:
               </h3>
             </FadeInUp>
-            <motion.div 
+            <motion.div
               className="flex flex-wrap gap-2 mb-6"
               variants={staggerContainer}
               initial="hidden"
@@ -87,7 +91,7 @@ export default function VisaApplication() {
                 </motion.div>
               ))}
 
-              <motion.div 
+              <motion.div
                 className="flex items-center bg-gray-100 rounded-full px-4 py-2"
                 variants={itemVariants}
               >
@@ -101,14 +105,14 @@ export default function VisaApplication() {
               </h3>
             </FadeInUp>
 
-            <motion.div 
+            <motion.div
               className="space-y-4"
               variants={staggerContainer}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.3 }}
             >
-              <motion.div 
+              <motion.div
                 className="flex items-start border-l-4 border-primary100 pl-4 py-2"
                 variants={itemVariants}
               >
@@ -123,7 +127,7 @@ export default function VisaApplication() {
                 </div>
               </motion.div>
 
-              <motion.div 
+              <motion.div
                 className="flex items-start border-l-4 border-primary100 pl-4 py-2"
                 variants={itemVariants}
               >
@@ -138,7 +142,7 @@ export default function VisaApplication() {
                 </div>
               </motion.div>
 
-              <motion.div 
+              <motion.div
                 className="flex items-start border-l-4 border-primary100 pl-4 py-2"
                 variants={itemVariants}
               >
@@ -153,7 +157,7 @@ export default function VisaApplication() {
                 </div>
               </motion.div>
 
-              <motion.div 
+              <motion.div
                 className="flex items-start border-l-4 border-primary100 pl-4 py-2"
                 variants={itemVariants}
               >
@@ -183,9 +187,9 @@ export default function VisaApplication() {
             <FadeInUp>
               <div className="border-l-4 border-primary100 pl-4 mb-6">
                 <p className="text-white">
-                  If your country is not eligible for visa-free or visa-on-arrival
-                  entry, you must apply in advance through a Tunisian embassy or
-                  consulate.
+                  If your country is not eligible for visa-free or
+                  visa-on-arrival entry, you must apply in advance through a
+                  Tunisian embassy or consulate.
                 </p>
               </div>
             </FadeInUp>
@@ -196,17 +200,14 @@ export default function VisaApplication() {
               </h3>
             </FadeInUp>
 
-            <motion.div 
+            <motion.div
               className="space-y-6"
               variants={staggerContainer}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.3 }}
             >
-              <motion.div 
-                className="flex"
-                variants={itemVariants}
-              >
+              <motion.div className="flex" variants={itemVariants}>
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     1
@@ -223,10 +224,7 @@ export default function VisaApplication() {
                 </div>
               </motion.div>
 
-              <motion.div 
-                className="flex"
-                variants={itemVariants}
-              >
+              <motion.div className="flex" variants={itemVariants}>
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     2
@@ -250,10 +248,7 @@ export default function VisaApplication() {
                 </div>
               </motion.div>
 
-              <motion.div 
-                className="flex"
-                variants={itemVariants}
-              >
+              <motion.div className="flex" variants={itemVariants}>
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     3
@@ -270,10 +265,7 @@ export default function VisaApplication() {
                 </div>
               </motion.div>
 
-              <motion.div 
-                className="flex"
-                variants={itemVariants}
-              >
+              <motion.div className="flex" variants={itemVariants}>
                 <div className="flex-shrink-0 mr-4">
                   <div className="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-primary100 font-bold">
                     4

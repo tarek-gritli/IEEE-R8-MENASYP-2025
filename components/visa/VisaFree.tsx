@@ -1,7 +1,7 @@
 "use client";
 
 import Section from "../Section";
-import { visaFree } from "@/constants";
+import { visaFree } from "@/data";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
@@ -13,8 +13,8 @@ export default function VisaPolicy() {
       transition: {
         staggerChildren: 0.05,
         delayChildren: 0.2,
-      }
-    }
+      },
+    },
   };
 
   const flagVariants = {
@@ -27,9 +27,9 @@ export default function VisaPolicy() {
         type: "spring" as const,
         stiffness: 120,
         damping: 12,
-        duration: 0.6
-      }
-    }
+        duration: 0.6,
+      },
+    },
   };
 
   return (
@@ -39,7 +39,7 @@ export default function VisaPolicy() {
       className="flex flex-col items-center"
       id="visa-free"
     >
-      <motion.div 
+      <motion.div
         className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8 xl:grid-cols-8 gap-6 max-w-6xl"
         variants={staggerContainer}
         initial="hidden"
@@ -47,13 +47,13 @@ export default function VisaPolicy() {
         viewport={{ once: true, amount: 0.2 }}
       >
         {visaFree.map((country, index) => (
-          <motion.div 
-            key={index} 
+          <motion.div
+            key={index}
             className="flex flex-col items-center group"
             variants={flagVariants}
-            whileHover={{ 
+            whileHover={{
               scale: 1.1,
-              transition: { type: "spring", stiffness: 300, damping: 20 }
+              transition: { type: "spring", stiffness: 300, damping: 20 },
             }}
           >
             <div className="relative w-24 h-16 rounded-md overflow-hidden">
