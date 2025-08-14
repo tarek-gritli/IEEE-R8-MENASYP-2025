@@ -72,7 +72,7 @@ const Hero = () => {
         <motion.div variants={fadeInUp} transition={{ delay: 0.8 }}>
           <Link href="/registration">
             <ActionButton
-              text="Register Now!"
+              text="Register for the Technical Pass!"
               className="mt-4"
               disabled={false}
             />

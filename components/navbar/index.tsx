@@ -45,7 +45,10 @@ export default function Navbar() {
 
         <div className="hidden md:flex items-center">
           <Link href="/registration">
-            <ActionButton text="Register Now!" disabled={false} />
+            <ActionButton
+              text="Register for the Technical Pass!"
+              disabled={false}
+            />
           </Link>
         </div>
 
@@ -84,7 +87,7 @@ export default function Navbar() {
             <div className="pt-4">
               <Link href="/registration">
                 <ActionButton
-                  text="Register Now!"
+                  text="Register for the Technical Pass!"
                   disabled={false}
                   onClick={() => setMobileMenuOpen(false)}
                 />
