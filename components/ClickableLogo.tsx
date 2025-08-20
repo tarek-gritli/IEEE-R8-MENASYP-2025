@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 interface ClickableLogoProps {
-  contributor: Contributor;
+  contributor: Sponsor;
   index: number;
   itemVariants: any;
   size?: "large" | "medium" | "small";

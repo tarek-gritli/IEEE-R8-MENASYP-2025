@@ -1,17 +1,22 @@
 "use client";
 
-import { sponsors } from "@/data";
 import Section from "./Section";
 import ClickableLogo from "./ClickableLogo";
 import { motion } from "framer-motion";
 
-export default function Sponsors() {
+interface SponsorsProps {
+  data: Sponsor[];
+  title: string;
+  description: string;
+}
+
+export default function Sponsors({ data, title, description }: SponsorsProps) {
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.15,
+        staggerChildren: 0.1,
         delayChildren: 0.2,
       },
     },
@@ -20,7 +25,7 @@ export default function Sponsors() {
   const itemVariants = {
     hidden: {
       opacity: 0,
-      y: 30,
+      y: 20,
       scale: 0.8,
     },
     visible: {
@@ -36,58 +41,36 @@ export default function Sponsors() {
     },
   };
 
+  const getGridClasses = () => {
+    const count = data.length;
+    if (count === 1) return "flex justify-center";
+    if (count === 2) return "grid grid-cols-1 sm:grid-cols-2 justify-items-center";
+    if (count === 3) return "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 justify-items-center";
+    return "grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6";
+  };
+
   return (
     <Section
-      title="Our IEEE Sponsors"
-      description="Check out our IEEE sponsors"
-      className="items-center"
+      title={title}
+      description={description}
+      id="partners"
     >
       <div className="max-w-6xl mx-auto px-4">
         <motion.div
-          className="space-y-8 sm:space-y-12 flex flex-col items-center"
+          className={`${getGridClasses()} gap-6 sm:gap-8`}
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          {/* First row - First 2 sponsors (Large) */}
-          <div className="flex justify-center gap-8 sm:gap-12 md:gap-16">
-            {sponsors.slice(0, 2).map((sponsor, index) => (
-              <ClickableLogo
-                key={`sponsor-${index}`}
-                contributor={sponsor}
-                index={index}
-                itemVariants={itemVariants}
-                size="large"
-              />
-            ))}
-          </div>
-
-          {/* Second row - Next 3 sponsors (Medium) */}
-          <div className="flex justify-center gap-6 sm:gap-8 md:gap-12">
-            {sponsors.slice(2, 5).map((sponsor, index) => (
-              <ClickableLogo
-                key={`sponsor-${index + 2}`}
-                contributor={sponsor}
-                index={index + 2}
-                itemVariants={itemVariants}
-                size="medium"
-              />
-            ))}
-          </div>
-
-          {/* Third row - Last 2 sponsors (Small) */}
-          <div className="flex justify-center gap-6 sm:gap-8">
-            {sponsors.slice(5, 7).map((sponsor, index) => (
-              <ClickableLogo
-                key={`sponsor-${index + 5}`}
-                contributor={sponsor}
-                index={index + 5}
-                itemVariants={itemVariants}
-                size="small"
-              />
-            ))}
-          </div>
+          {data.map((sponsor, index) => (
+            <ClickableLogo
+              key={`sponsor-${index}`}
+              contributor={sponsor}
+              index={index}
+              itemVariants={itemVariants}
+            />
+          ))}
         </motion.div>
       </div>
     </Section>

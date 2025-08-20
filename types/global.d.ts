@@ -5,7 +5,7 @@ interface Speaker {
   image?: string;
 }
 
-interface Contributor {
+interface Sponsor {
   title: string;
   imageSrc: string;
   altText: string;

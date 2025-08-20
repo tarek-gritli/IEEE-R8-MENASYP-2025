@@ -1,4 +1,4 @@
-export const contributors: Contributor[] = [
+export const ieeePartners: Sponsor[] = [
   {
     title: "IEEE Region 8",
     imageSrc:
