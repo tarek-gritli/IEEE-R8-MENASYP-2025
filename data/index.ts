@@ -6,3 +6,4 @@ export * from "./countries";
 export * from "./program";
 export * from "./sponsors";
 export * from "./visa";
+export * from "./speakers";

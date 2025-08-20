@@ -20,6 +20,10 @@ export const navbarLinks: NavbarLink[] = [
     label: "Program",
   },
   {
+    route: "/speakers/",
+    label: "Speakers",
+  },
+  {
     route: "/partners/",
     label: "Partners",
   },

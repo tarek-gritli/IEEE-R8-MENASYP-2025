@@ -1,8 +1,8 @@
 interface Speaker {
-  id: number;
   name: string;
-  title: string;
-  image: string;
+  organisation: string;
+  country: string;
+  image?: string;
 }
 
 interface Contributor {
