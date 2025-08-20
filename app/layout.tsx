@@ -46,9 +46,9 @@ export default function RootLayout({
           media="(prefers-color-scheme: dark)"
         />
       </head>
-      <body className={`${instrumentSans.variable} antialiased bg-dark`}>
+      <body className={`${instrumentSans.variable} antialiased bg-dark min-h-screen flex flex-col`}>
         <Navbar />
-        <main className="flex-grow">{children}</main>
+        <main className="flex-grow flex flex-col">{children}</main>
         <Footer />
       </body>
       <GoogleAnalytics gaId="G-Z0K77GSQ3P" />
