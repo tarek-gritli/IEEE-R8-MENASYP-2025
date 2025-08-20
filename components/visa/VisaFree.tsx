@@ -38,6 +38,7 @@ export default function VisaPolicy() {
       description="Citizens of the following countries do not need a visa for short stays (typically 90 days or less)"
       className="flex flex-col items-center"
       id="visa-free"
+      disableAnimation={true}
     >
       <motion.div
         className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8 xl:grid-cols-8 gap-6 max-w-6xl"
