@@ -9,12 +9,14 @@ const Section = ({
   children,
   id,
   className = "",
+  disableAnimation = false,
 }: {
   title: string;
   description?: string;
   children: React.ReactNode;
   id?: string;
   className?: string;
+  disableAnimation?: boolean;
 }) => {
   return (
     <section
@@ -23,9 +25,7 @@ const Section = ({
     >
       <TextWithPattern title={title} description={description} />
 
-      <FadeInUp>
-        {children}
-      </FadeInUp>
+      {disableAnimation ? children : <FadeInUp>{children}</FadeInUp>}
     </section>
   );
 };
