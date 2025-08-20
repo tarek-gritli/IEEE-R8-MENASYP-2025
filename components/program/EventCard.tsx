@@ -1,0 +1,99 @@
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import { Clock, MapPin, Users } from "lucide-react";
+import { SubItemCard } from "./SubItemCard";
+
+interface EventCardProps {
+  event: ProgramItem;
+  dayIndex: number;
+  eventIndex: number;
+}
+
+export const EventCard = ({ event, dayIndex, eventIndex }: EventCardProps) => {
+  const hasSubItems = event.subItems && event.subItems.length > 0;
+
+  if (hasSubItems) {
+    return (
+      <div className="bg-gray-50 rounded-lg overflow-hidden border border-gray-200">
+        <Accordion type="single" collapsible>
+          <AccordionItem
+            value={`item-${dayIndex}-${eventIndex}`}
+            className="border-none"
+          >
+            <AccordionTrigger className="px-6 py-4 hover:bg-gray-100 transition-colors">
+              <div className="flex items-center justify-between w-full">
+                <div className="flex items-center gap-4">
+                  <div className="flex items-center gap-2 text-primary100 min-w-[140px]">
+                    <Clock className="w-4 h-4" />
+                    <span className="text-sm font-semibold">{event.time}</span>
+                  </div>
+                  <div className="text-left">
+                    <h3 className="text-gray-900 font-semibold text-lg">
+                      {event.title}
+                    </h3>
+                    {event.description && (
+                      <p className="text-gray-600 text-sm mt-1">
+                        {event.description}
+                      </p>
+                    )}
+                    {event.speakers && event.speakers.length > 0 && (
+                      <div className="flex items-center gap-2 mt-2">
+                        <Users className="w-4 h-4 text-gray-500" />
+                        <p className="text-gray-600 text-sm">
+                          {event.speakers.join(", ")}
+                        </p>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </AccordionTrigger>
+            <AccordionContent className="px-6 pb-4">
+              <div className="ml-[156px] space-y-3">
+                {event.subItems!.map((subItem, subIndex) => (
+                  <SubItemCard key={subIndex} subItem={subItem} />
+                ))}
+              </div>
+            </AccordionContent>
+          </AccordionItem>
+        </Accordion>
+      </div>
+    );
+  }
+
+  return (
+    <div className="bg-gray-50 rounded-lg overflow-hidden border border-gray-200">
+      <div className="px-6 py-4">
+        <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2 text-primary100 min-w-[140px]">
+            <Clock className="w-4 h-4" />
+            <span className="text-sm font-semibold">{event.time}</span>
+          </div>
+          <div>
+            <h3 className="text-gray-900 font-semibold text-lg">
+              {event.title}
+            </h3>
+            {event.description && (
+              <div className="flex items-center gap-2 mt-1">
+                <MapPin className="w-4 h-4 text-gray-500" />
+                <p className="text-gray-600 text-sm">{event.description}</p>
+              </div>
+            )}
+            {event.speakers && event.speakers.length > 0 && (
+              <div className="flex items-center gap-2 mt-2">
+                <Users className="w-4 h-4 text-gray-500" />
+                <p className="text-gray-600 text-sm">
+                  {event.speakers.join(", ")}
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};

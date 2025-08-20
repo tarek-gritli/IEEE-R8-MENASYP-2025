@@ -51,3 +51,23 @@ interface ProgramEvent {
 interface CongressProgram {
   [day: string]: ProgramEvent[];
 }
+
+interface ProgramSubItem {
+  name: string;
+  duration?: string;
+  speakers?: string[];
+}
+
+interface ProgramItem {
+  time: string;
+  title: string;
+  description?: string;
+  speakers?: string[];
+  subItems?: ProgramSubItem[];
+}
+
+interface DaySchedule {
+  date: string;
+  title: string;
+  events: ProgramItem[];
+}
