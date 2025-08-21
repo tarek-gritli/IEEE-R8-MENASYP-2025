@@ -1,5 +1,20 @@
 export const speakers: Speaker[] = [
   {
+    name: "Kathleen A. Kramer",
+    organisation: "President and CEO of IEEE",
+    country: "United States of America",
+    image:
+      "https://res.cloudinary.com/dndykifci/image/upload/v1755802688/download_mdpl87.jpg",
+  },
+  {
+    name: "Antonio Luque",
+    organisation:
+      "Professor of Electronics Engineering at the University of Seville",
+    country: "Spain",
+    image:
+      "https://res.cloudinary.com/dndykifci/image/upload/v1755802694/download_kquwfr.jpg",
+  },
+  {
     name: "Abdulateef Aliyu",
     organisation:
       "GM Projects at Phase 3 Telecom & IEEE R8 Zone Representative",
@@ -29,7 +44,7 @@ export const speakers: Speaker[] = [
       "Associate Professor of Computer Engineering at Nile University & IEEE R8 YP Chair",
     country: "Egypt",
     image:
-      "https://res.cloudinary.com/dndykifci/image/upload/v1755784642/Screenshot_from_2025-08-21_14-57-13_jgw5up.png",
+      "https://res.cloudinary.com/dndykifci/image/upload/v1755801770/Mohamed_Saeed_Darweesh_rxenxk_6be64f.webp",
   },
   {
     name: "Abdelrahman Metwally",
@@ -138,5 +153,29 @@ export const speakers: Speaker[] = [
     country: "Tunisia",
     image:
       "https://res.cloudinary.com/dndykifci/image/upload/v1755781607/download_vyy3q2.jpg",
+  },
+  {
+    name: "Wajih Letaief ",
+    organisation:
+      "IEEE Tunisia Section CyberSecurity Local Group Chair & Executive Manager New Ways Holding",
+    country: "Tunisia",
+    image:
+      "https://res.cloudinary.com/dndykifci/image/upload/v1755803448/3A8m6dT_giygxy.png",
+  },
+  {
+    name: "Baha eddine Hammou",
+    organisation:
+      "Electrical Engineer specialized in Embedded Systems and IoT & Corresponding member, IEEE Region 8 Women in Engineering Committee",
+    country: "Tunisia",
+    image:
+      "https://res.cloudinary.com/dndykifci/image/upload/v1755803274/IMG_0157_rydtix.webp",
+  },
+  {
+    name: "Baya Bouchaala",
+    organisation:
+      "Telecommunications Engineer, KPIT TECHNOLOGIES & Chair, IEEE WIE Tunisia Section affinity group",
+    country: "Tunisia",
+    image:
+      "https://res.cloudinary.com/dndykifci/image/upload/v1755803277/baya_ugjnhk.jpg",
   },
 ];

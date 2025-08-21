@@ -2,7 +2,7 @@ interface Speaker {
   name: string;
   organisation: string;
   country: string;
-  image?: string;
+  image: string;
 }
 
 interface Sponsor {
