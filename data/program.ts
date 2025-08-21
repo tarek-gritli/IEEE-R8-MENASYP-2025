@@ -101,7 +101,9 @@ export const programSchedule: DaySchedule[] = [
         time: "10:00 – 11:30 AM",
         title: "Workshop Session 1",
         subItems: [
-          { name: "Workshop 1 (R8 SAC): IEEE SB Masterclass" },
+          {
+            name: "Workshop 1 (R8 Entrepreneurship): IEEE R8 Programs to Support Entrepreneurship",
+          },
           {
             name: "Workshop 2 (SAC): Best Practices for Student Activities: Insights and Inspiration from IEEE Tunisia",
           },
@@ -128,9 +130,7 @@ export const programSchedule: DaySchedule[] = [
         title: "Workshop Session 3",
         subItems: [
           { name: "Workshop 5 (Africa Council)" },
-          {
-            name: "Workshop 6 (R8 Entrepreneurship): IEEE R8 Programs to Support Entrepreneurship",
-          },
+          { name: "Workshop 6 (R8 SAC): IEEE SB Masterclass" },
           { name: "Workshop 7 (R8 YP): R8 YPs in Action" },
           { name: "Workshop 8 (R8 WIE)" },
         ],
