@@ -56,7 +56,7 @@ export const programSchedule: DaySchedule[] = [
         title: "Poster Session",
       },
       {
-        time: "5:50 – 7:10 PM",
+        time: "6:00 – 7:30 PM",
         title: "Panel Discussion",
         description:
           "Bridging the Gap Between Academia and Industry: Skills, Innovation, and Career Pathways for the Next Generation",
@@ -88,14 +88,12 @@ export const programSchedule: DaySchedule[] = [
         time: "9:00 – 9:40 AM",
         title: "Keynote Session 1",
         subItems: [
-          { name: "Keynote 1: Roua Touhri" },
-          { name: "Keynote 2: Adam – SB Financial Management" },
-          { name: "Keynote 3: Mohamed Amine Ben Hellal - VTS Benefits" },
+          {
+            name: "Keynote 1: Roua Touhri – Shaping the Future: AI and Enterprise Architecture",
+          },
+          { name: "Keynote 2: Adam Jastrzebski – SB Financial Management" },
+          { name: "Keynote 3: Mohamed Amine Ben Hellal – VTS Benefits" },
         ],
-      },
-      {
-        time: "9:40 – 10:00 AM",
-        title: "Coffee Break",
       },
       {
         time: "10:00 – 11:30 AM",
@@ -111,12 +109,16 @@ export const programSchedule: DaySchedule[] = [
         ],
       },
       {
+        time: "11:30 – 11:55 AM",
+        title: "Coffee Break",
+      },
+      {
         time: "12:00 – 1:00 PM",
         title: "Workshop Session 2",
         subItems: [
           { name: "Workshop 4 (Nano Mentoring): 1-to-1 Mentoring Session" },
           {
-            name: "Workshop 5 (Jeewika): My Journey from Sri Lanka to Silicon Valley: Engineering Dreams into the Metaverse",
+            name: "Workshop 5 (Jeewika Ranaweera): My Journey from Sri Lanka to Silicon Valley: Engineering Dreams into the Metaverse",
           },
           { name: "Workshop 6 (SIGHT Round table session)" },
         ],
@@ -129,7 +131,9 @@ export const programSchedule: DaySchedule[] = [
         time: "2:30 – 4:00 PM",
         title: "Workshop Session 3",
         subItems: [
-          { name: "Workshop 5 (Africa Council)" },
+          {
+            name: "Workshop 5 (Africa Council): Shaping the Future of Students and YPs in Africa with IEEE",
+          },
           { name: "Workshop 6 (R8 SAC): IEEE SB Masterclass" },
           { name: "Workshop 7 (R8 YP): R8 YPs in Action" },
           { name: "Workshop 8 (R8 WIE)" },
