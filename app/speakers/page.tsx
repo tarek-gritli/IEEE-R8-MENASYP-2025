@@ -62,11 +62,11 @@ const Speakers = () => {
       className="items-center mt-20 md:mt-24"
       disableAnimation={true}
     >
-      <div className="container mx-auto px-4 max-w-full overflow-x-hidden">
+      <div className="container mx-auto px-4">
         {/* Guest Speakers Section */}
         <div className="mb-6">
           <motion.div
-            className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-2xl mx-auto"
+            className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto"
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"
@@ -115,7 +115,7 @@ const Speakers = () => {
         {/* Regular Speakers Section */}
         <div>
           <motion.div
-            className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6"
+            className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"
             variants={containerVariants}
             initial="hidden"
             whileInView="visible"
@@ -132,12 +132,12 @@ const Speakers = () => {
                 whileTap={{ scale: 0.98 }}
               >
                 <Card className="h-full transition-shadow duration-300 hover:shadow-lg bg-white border border-gray-200">
-                  <CardHeader className="pb-2 sm:pb-3 px-2 sm:px-4">
+                  <CardHeader className="pb-3">
                     {speaker.image && (
                       <Image
                         src={speaker.image}
                         alt={speaker.name}
-                        className="object-cover mx-auto rounded-full w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24"
+                        className="object-cover mx-auto rounded-full w-26 h-26"
                         width={96}
                         height={96}
                         onError={(e) => {
@@ -145,16 +145,16 @@ const Speakers = () => {
                         }}
                       />
                     )}
-                    <CardTitle className="text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-center leading-tight mt-2">
+                    <CardTitle className="text-sm sm:text-base md:text-lg font-semibold text-center leading-tight">
                       {speaker.name}
                     </CardTitle>
                   </CardHeader>
 
-                  <CardContent className="text-center space-y-1 sm:space-y-2 px-2 sm:px-4">
-                    <p className="text-xs sm:text-sm font-medium text-gray-700 line-clamp-2">
+                  <CardContent className="text-center space-y-2">
+                    <p className="text-sm font-medium text-gray-700">
                       {speaker.organisation}
                     </p>
-                    <div className="flex items-center justify-center gap-1 sm:gap-2">
+                    <div className="flex items-center justify-center gap-2">
                       {speaker.country && (
                         <Image
                           src={`https://cdn.countryflags.com/thumbs/${speaker.country
@@ -163,10 +163,10 @@ const Speakers = () => {
                           alt={`${speaker.country} flag`}
                           width={24}
                           height={16}
-                          className="object-cover rounded-sm w-4 h-3 sm:w-5 sm:h-3.5 md:w-6 md:h-4"
+                          className="object-cover rounded-sm"
                         />
                       )}
-                      <p className="text-xs sm:text-sm text-gray-500 truncate">{speaker.country}</p>
+                      <p className="text-sm text-gray-500">{speaker.country}</p>
                     </div>
                   </CardContent>
                 </Card>
