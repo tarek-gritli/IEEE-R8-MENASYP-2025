@@ -24,15 +24,15 @@ export const EventCard = ({ event, dayIndex, eventIndex }: EventCardProps) => {
             value={`item-${dayIndex}-${eventIndex}`}
             className="border-none"
           >
-            <AccordionTrigger className="px-6 py-4 hover:bg-gray-100 transition-colors">
-              <div className="flex items-center justify-between w-full">
-                <div className="flex items-center gap-4">
-                  <div className="flex items-center gap-2 text-primary100 min-w-[140px]">
+            <AccordionTrigger className="px-4 sm:px-6 py-3 sm:py-4 hover:bg-gray-100 transition-colors">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between w-full gap-2 sm:gap-4">
+                <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+                  <div className="flex items-center gap-2 text-primary100 sm:min-w-[140px]">
                     <Clock className="w-4 h-4" />
                     <span className="text-sm font-semibold">{event.time}</span>
                   </div>
                   <div className="text-left">
-                    <h3 className="text-gray-900 font-semibold text-lg">
+                    <h3 className="text-gray-900 font-semibold text-base sm:text-lg">
                       {event.title}
                     </h3>
                     {event.description && (
@@ -52,8 +52,8 @@ export const EventCard = ({ event, dayIndex, eventIndex }: EventCardProps) => {
                 </div>
               </div>
             </AccordionTrigger>
-            <AccordionContent className="px-6 pb-4">
-              <div className="ml-[156px] space-y-3">
+            <AccordionContent className="px-4 sm:px-6 pb-3 sm:pb-4">
+              <div className="sm:ml-[156px] space-y-3">
                 {event.subItems!.map((subItem, subIndex) => (
                   <SubItemCard key={subIndex} subItem={subItem} />
                 ))}
@@ -67,14 +67,14 @@ export const EventCard = ({ event, dayIndex, eventIndex }: EventCardProps) => {
 
   return (
     <div className="bg-gray-50 rounded-lg overflow-hidden border border-gray-200">
-      <div className="px-6 py-4">
-        <div className="flex items-center gap-4">
-          <div className="flex items-center gap-2 text-primary100 min-w-[140px]">
+      <div className="px-4 sm:px-6 py-3 sm:py-4">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+          <div className="flex items-center gap-2 text-primary100 sm:min-w-[140px]">
             <Clock className="w-4 h-4" />
             <span className="text-sm font-semibold">{event.time}</span>
           </div>
           <div>
-            <h3 className="text-gray-900 font-semibold text-lg">
+            <h3 className="text-gray-900 font-semibold text-base sm:text-lg">
               {event.title}
             </h3>
             {event.description && (

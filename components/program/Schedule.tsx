@@ -9,10 +9,10 @@ const Schedule = () => {
   return (
     <div
       id="schedule"
-      className="bg-dark min-h-screen flex flex-col py-12 px-4"
+      className="bg-dark min-h-screen flex flex-col py-8 sm:py-12 px-4 sm:px-6 lg:px-8"
     >
-      <div className="max-w-6xl mx-auto w-full">
-        <h1 className="text-4xl md:text-5xl text-white font-bold text-center mb-12">
+      <div className="max-w-7xl mx-auto w-full">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl text-white font-bold text-center mb-8 sm:mb-12">
           Event Schedule
         </h1>
 

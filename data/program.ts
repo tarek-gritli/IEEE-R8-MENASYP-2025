@@ -105,7 +105,9 @@ export const programSchedule: DaySchedule[] = [
           {
             name: "Workshop 2 (SAC): Best Practices for Student Activities: Insights and Inspiration from IEEE Tunisia",
           },
-          { name: "Workshop 3 (SIGHT)" },
+          {
+            name: "Workshop 3 (SIGHT): Empowering Humanity through Technology: Hands-On Workshop",
+          },
         ],
       },
       {
@@ -120,7 +122,9 @@ export const programSchedule: DaySchedule[] = [
           {
             name: "Workshop 5 (Jeewika Ranaweera): My Journey from Sri Lanka to Silicon Valley: Engineering Dreams into the Metaverse",
           },
-          { name: "Workshop 6 (SIGHT Round table session)" },
+          {
+            name: "Workshop 6 (SIGHT Round table session): Empowering Humanity through Technology: Hands-On Workshop",
+          },
         ],
       },
       {
