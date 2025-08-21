@@ -82,7 +82,7 @@ const Speakers = () => {
                 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <Card className="h-full transition-shadow duration-300 hover:shadow-lg bg-gradient-to-br from-gray-900 to-gray-800 dark:from-gray-800 dark:to-gray-700 border border-gray-600 dark:border-gray-500 relative overflow-hidden">
+                <Card className="h-full transition-shadow duration-300 hover:shadow-lg bg-gradient-to-br from-gray-900 to-gray-800 border border-gray-600 relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
                   <CardHeader className="pb-3 relative z-10">
                     <div className="w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-4 rounded-full overflow-hidden bg-gray-700 shadow-lg">
@@ -114,7 +114,7 @@ const Speakers = () => {
 
         {/* Regular Speakers Section */}
         <div>
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 text-gray-800 dark:text-gray-100">
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 text-gray-800">
             Speakers
           </h2>
           <motion.div
@@ -134,7 +134,7 @@ const Speakers = () => {
                 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <Card className="h-full transition-shadow duration-300 hover:shadow-lg bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
+                <Card className="h-full transition-shadow duration-300 hover:shadow-lg bg-white border border-gray-200">
                   <CardHeader className="pb-3">
                     {speaker.image && (
                       <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 mx-auto mb-2 rounded-full overflow-hidden bg-gray-200">
@@ -156,7 +156,7 @@ const Speakers = () => {
                   </CardHeader>
 
                   <CardContent className="text-center space-y-2">
-                    <p className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    <p className="text-sm font-medium text-gray-700">
                       {speaker.organisation}
                     </p>
                     <div className="flex items-center justify-center gap-2">
@@ -171,9 +171,7 @@ const Speakers = () => {
                           className="object-cover rounded-sm"
                         />
                       )}
-                      <p className="text-sm text-gray-500 dark:text-gray-500">
-                        {speaker.country}
-                      </p>
+                      <p className="text-sm text-gray-500">{speaker.country}</p>
                     </div>
                   </CardContent>
                 </Card>
