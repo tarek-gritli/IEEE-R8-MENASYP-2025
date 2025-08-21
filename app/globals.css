@@ -120,10 +120,22 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
   }
 
   body {
     @apply bg-background text-foreground;
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+  }
+
+  /* Prevent horizontal scroll on all elements */
+  main,
+  section,
+  div {
+    max-width: 100vw;
   }
 }
 

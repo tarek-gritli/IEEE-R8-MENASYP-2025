@@ -6,10 +6,10 @@ import NavLink from "../navbar/NavLink";
 
 const Footer = () => {
   return (
-    <footer className="footer-gradient relative w-full p-4">
-      <div className="container mx-auto px-4 py-4">
-        <div className="flex flex-col items-center gap-8">
-          <div className="w-24 md:w-32">
+    <footer className="footer-gradient relative w-full max-w-full overflow-x-hidden p-4">
+      <div className="container mx-auto px-4 py-4 max-w-full">
+        <div className="flex flex-col items-center gap-6 sm:gap-8">
+          <div className="w-20 xs:w-24 md:w-32">
             <Image
               src="/logo-icon-white.svg"
               alt="MenaSYP logo"
@@ -18,8 +18,8 @@ const Footer = () => {
             />
           </div>
 
-          <nav className="w-full">
-            <ul className="flex flex-wrap justify-center gap-x-4 gap-y-2 md:gap-x-8">
+          <nav className="w-full max-w-full">
+            <ul className="flex flex-wrap justify-center gap-x-2 xs:gap-x-3 gap-y-2 text-xs xs:text-sm sm:text-base sm:gap-x-4 md:gap-x-8">
               {navbarLinks.map((link) => (
                 <li key={link.route}>
                   <NavLink href={link.route}>{link.label}</NavLink>
@@ -67,7 +67,7 @@ const Footer = () => {
             </Link>
           </div>
 
-          <p className="text-sm md:text-base text-center text-[#675973]">
+          <p className="text-xs sm:text-sm md:text-base text-center text-[#675973] px-4">
             IEEE MENASYP Tunisia 2025 - All Rights Reserved
           </p>
         </div>

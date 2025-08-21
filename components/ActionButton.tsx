@@ -20,9 +20,9 @@ const ActionButton = ({
   disabled,
 }: ActionButtonProps) => {
   const sizeClasses = {
-    sm: "text-xs px-3 py-1.5 h-8",
-    md: "text-sm px-4 py-2 h-10",
-    lg: "text-base px-5 py-2.5 h-12",
+    sm: "text-[10px] xs:text-xs px-2 sm:px-3 py-1 sm:py-1.5 min-h-[28px] sm:min-h-[32px]",
+    md: "text-[11px] xs:text-xs sm:text-sm px-2 xs:px-3 sm:px-4 py-1.5 sm:py-2 min-h-[32px] sm:min-h-[40px]",
+    lg: "text-xs xs:text-sm sm:text-base px-3 xs:px-4 sm:px-5 py-2 sm:py-2.5 min-h-[40px] sm:min-h-[48px]",
   };
 
   return (
@@ -30,9 +30,10 @@ const ActionButton = ({
       whileHover={{ scale: 1.05 }}
       whileTap={buttonTap.tap}
       transition={{ type: "spring", stiffness: 400, damping: 25 }}
+      className="max-w-full"
     >
       <Button
-        className={`bg-primary100 cursor-pointer hover:bg-[#C31B44] font-bold text-white transition-all duration-300 ${
+        className={`bg-primary100 cursor-pointer hover:bg-[#C31B44] font-bold text-white transition-all duration-300 whitespace-normal break-words ${
           sizeClasses[size]
         } ${className || ""}`}
         onClick={onClick}

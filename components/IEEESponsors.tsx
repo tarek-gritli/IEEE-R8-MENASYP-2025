@@ -40,7 +40,7 @@ export default function IEEESponsors() {
     <Section
       title="Our IEEE Sponsors"
       description="Check out our IEEE sponsors"
-      className="items-center"
+      className="items-center p-4"
     >
       <div className="max-w-6xl mx-auto px-4">
         <motion.div
