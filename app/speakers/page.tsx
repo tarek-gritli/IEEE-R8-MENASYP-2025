@@ -114,9 +114,6 @@ const Speakers = () => {
 
         {/* Regular Speakers Section */}
         <div>
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 text-gray-800">
-            Speakers
-          </h2>
           <motion.div
             className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"
             variants={containerVariants}
@@ -137,18 +134,16 @@ const Speakers = () => {
                 <Card className="h-full transition-shadow duration-300 hover:shadow-lg bg-white border border-gray-200">
                   <CardHeader className="pb-3">
                     {speaker.image && (
-                      <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 mx-auto mb-2 rounded-full overflow-hidden bg-gray-200">
-                        <Image
-                          src={speaker.image}
-                          alt={speaker.name}
-                          className="object-cover"
-                          width={96}
-                          height={96}
-                          onError={(e) => {
-                            e.currentTarget.style.display = "none";
-                          }}
-                        />
-                      </div>
+                      <Image
+                        src={speaker.image}
+                        alt={speaker.name}
+                        className="object-cover mx-auto rounded-full w-26 h-26"
+                        width={96}
+                        height={96}
+                        onError={(e) => {
+                          e.currentTarget.style.display = "none";
+                        }}
+                      />
                     )}
                     <CardTitle className="text-sm sm:text-base md:text-lg font-semibold text-center leading-tight">
                       {speaker.name}
