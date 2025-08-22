@@ -3,13 +3,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
-interface Speaker {
-  name: string;
-  organisation: string;
-  country: string;
-  image: string;
-}
-
 interface SpeakerCardProps {
   speaker: Speaker;
   index: number;
@@ -31,6 +24,17 @@ const SpeakerCard: React.FC<SpeakerCardProps> = ({
     return `https://cdn.countryflags.com/thumbs/${country
       .toLowerCase()
       .replace(/ /g, "-")}/flag-400.png`;
+  };
+
+  const getFlagUrl = (speaker: Speaker) => {
+    if (speaker.customFlag) {
+      return speaker.customFlag;
+    }
+    return getCountryFlagUrl(speaker.country);
+  };
+
+  const getDisplayCountryName = (speaker: Speaker) => {
+    return speaker.customCountryName || speaker.country;
   };
 
   const cardStyles = isGuestSpeaker
@@ -116,14 +120,16 @@ const SpeakerCard: React.FC<SpeakerCardProps> = ({
           <div className="flex items-center justify-center gap-2">
             {speaker.country && (
               <Image
-                src={getCountryFlagUrl(speaker.country)}
-                alt={`${speaker.country} flag`}
+                src={getFlagUrl(speaker)}
+                alt={`${getDisplayCountryName(speaker)} flag`}
                 width={24}
                 height={16}
                 className="object-cover rounded-sm"
               />
             )}
-            <p className={`text-sm ${textStyles.country}`}>{speaker.country}</p>
+            <p className={`text-sm ${textStyles.country}`}>
+              {getDisplayCountryName(speaker)}
+            </p>
           </div>
         </CardContent>
       </Card>

@@ -96,7 +96,7 @@ const SponsorsCarousel = () => {
                   transition={{ type: "spring" as const, stiffness: 200 }}
                 >
                   <Image
-                    src={sponsor.imageSrc}
+                    src={sponsor.image}
                     alt={sponsor.altText}
                     width={128}
                     height={128}

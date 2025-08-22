@@ -65,7 +65,7 @@ export default function ClickableLogo({
         className={`${sizeClasses.container} relative ${sizeClasses.margin} flex-shrink-0`}
       >
         <Image
-          src={contributor.imageSrc}
+          src={contributor.image}
           alt={contributor.altText}
           fill
           sizes="(max-width: 640px) 6rem, (max-width: 768px) 8rem, (max-width: 1024px) 9rem, 10rem"

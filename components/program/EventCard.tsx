@@ -6,6 +6,7 @@ import {
 } from "@/components/ui/accordion";
 import { Clock, MapPin, Users } from "lucide-react";
 import { SubItemCard } from "./SubItemCard";
+import Link from "next/link";
 
 interface EventCardProps {
   event: ProgramItem;
@@ -36,9 +37,23 @@ export const EventCard = ({ event, dayIndex, eventIndex }: EventCardProps) => {
                       {event.title}
                     </h3>
                     {event.description && (
-                      <p className="text-gray-600 text-sm mt-1">
-                        {event.description}
-                      </p>
+                      <div className="flex items-center gap-2 mt-1">
+                        <MapPin className="w-4 h-4 text-gray-500" />
+                        {event.locationUrl ? (
+                          <Link
+                            href={event.locationUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-primary100 hover:text-primary200 text-sm underline cursor-pointer transition-colors"
+                          >
+                            {event.description}
+                          </Link>
+                        ) : (
+                          <p className="text-gray-600 text-sm">
+                            {event.description}
+                          </p>
+                        )}
+                      </div>
                     )}
                     {event.speakers && event.speakers.length > 0 && (
                       <div className="flex items-center gap-2 mt-2">
@@ -80,7 +95,18 @@ export const EventCard = ({ event, dayIndex, eventIndex }: EventCardProps) => {
             {event.description && (
               <div className="flex items-center gap-2 mt-1">
                 <MapPin className="w-4 h-4 text-gray-500" />
-                <p className="text-gray-600 text-sm">{event.description}</p>
+                {event.locationUrl ? (
+                  <a
+                    href={event.locationUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary100 hover:text-primary200 text-sm underline cursor-pointer transition-colors"
+                  >
+                    {event.description}
+                  </a>
+                ) : (
+                  <p className="text-gray-600 text-sm">{event.description}</p>
+                )}
               </div>
             )}
             {event.speakers && event.speakers.length > 0 && (

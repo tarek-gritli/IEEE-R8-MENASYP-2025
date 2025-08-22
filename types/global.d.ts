@@ -3,11 +3,13 @@ interface Speaker {
   organisation: string;
   country: string;
   image: string;
+  customFlag?: string;
+  customCountryName?: string;
 }
 
 interface Sponsor {
   title: string;
-  imageSrc: string;
+  image: string;
   altText: string;
   website?: string;
 }
@@ -64,6 +66,7 @@ interface ProgramItem {
   description?: string;
   speakers?: string[];
   subItems?: ProgramSubItem[];
+  locationUrl?: string;
 }
 
 interface DaySchedule {

@@ -70,9 +70,14 @@ export const programSchedule: DaySchedule[] = [
         ],
       },
       {
+        time: "8:00 PM",
+        title: "Meeting at the hotel lobby for the bus gathering",
+      },
+      {
         time: "9:00 – 11:00 PM",
         title: "Dinner & Hadhra Show",
         description: "Golden Arabesque, Lac 1",
+        locationUrl: "https://maps.app.goo.gl/nmnnNiUczAtqESmx7?g_st=ac",
       },
     ],
   },
@@ -103,7 +108,7 @@ export const programSchedule: DaySchedule[] = [
             name: "Workshop 1 (R8 Entrepreneurship): IEEE R8 Programs to Support Entrepreneurship",
           },
           {
-            name: "Workshop 2 (SAC): Best Practices for Student Activities: Insights and Inspiration from IEEE Tunisia",
+            name: "Workshop 2 (SAC): Section Student Branch Leaders meeting",
           },
           {
             name: "Workshop 3 (SIGHT): Empowering Humanity through Technology: Hands-On Workshop",
@@ -118,7 +123,9 @@ export const programSchedule: DaySchedule[] = [
         time: "12:00 – 1:00 PM",
         title: "Workshop Session 2",
         subItems: [
-          { name: "Workshop 4 (Nano Mentoring): 1-to-1 Mentoring Session" },
+          {
+            name: "Workshop 4 (Africa Council): Shaping the Future of Students and YPs in Africa with IEEE",
+          },
           {
             name: "Workshop 5 (Jeewika Ranaweera): My Journey from Sri Lanka to Silicon Valley: Engineering Dreams into the Metaverse",
           },
@@ -136,11 +143,12 @@ export const programSchedule: DaySchedule[] = [
         title: "Workshop Session 3",
         subItems: [
           {
-            name: "Workshop 5 (Africa Council): Shaping the Future of Students and YPs in Africa with IEEE",
+            name: "Workshop 7 (R8 SAC): IEEE SB Masterclass",
           },
-          { name: "Workshop 6 (R8 SAC): IEEE SB Masterclass" },
-          { name: "Workshop 7 (R8 YP): R8 YPs in Action" },
-          { name: "Workshop 8 (R8 WIE)" },
+          { name: "Workshop 8 (R8 YP): R8 YPs in Action" },
+          {
+            name: "Workshop 9 (R8 WIE): Transforming the MENA Region’s Innovation Landscape: Policy, People, and Potential",
+          },
         ],
       },
       {

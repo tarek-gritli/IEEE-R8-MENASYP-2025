@@ -44,17 +44,14 @@ export default function Sponsors({ data, title, description }: SponsorsProps) {
   const getGridClasses = () => {
     const count = data.length;
     if (count === 1) return "flex justify-center";
-    if (count === 2) return "grid grid-cols-1 sm:grid-cols-2 justify-items-center";
-    if (count === 3) return "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 justify-items-center";
+    if (count === 2) return "flex flex-col sm:flex-row justify-center items-center";
+    if (count === 3)
+      return "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 justify-center";
     return "grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6";
   };
 
   return (
-    <Section
-      title={title}
-      description={description}
-      id="partners"
-    >
+    <Section title={title} description={description}>
       <div className="max-w-6xl mx-auto px-4">
         <motion.div
           className={`${getGridClasses()} gap-6 sm:gap-8`}

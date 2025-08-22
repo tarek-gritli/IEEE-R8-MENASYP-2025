@@ -63,7 +63,7 @@ export default function IEEESponsors() {
             ))}
           </div>
 
-          {/* Second row - Next 3 sponsors (Medium) */}
+          {/* Second row - Next 4 sponsors (Medium) */}
           <div className="flex justify-center gap-6 sm:gap-8 md:gap-12">
             {ieeeSponsors.slice(2, 6).map((sponsor, index) => (
               <ClickableLogo
@@ -76,13 +76,13 @@ export default function IEEESponsors() {
             ))}
           </div>
 
-          {/* Third row - Last 2 sponsors (Small) */}
-          <div className="flex justify-center gap-6 sm:gap-8">
-            {ieeeSponsors.slice(6, 8).map((sponsor, index) => (
+          {/* Third row - Last 3 sponsors (Small) */}
+          <div className="flex justify-center gap-8 sm:gap-12 md:gap-16">
+            {ieeeSponsors.slice(6).map((sponsor, index) => (
               <ClickableLogo
-                key={`sponsor-${index + 5}`}
+                key={`sponsor-${index + 6}`}
                 contributor={sponsor}
-                index={index + 5}
+                index={index + 6}
                 itemVariants={itemVariants}
                 size="small"
               />

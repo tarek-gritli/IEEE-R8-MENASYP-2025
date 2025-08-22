@@ -9,7 +9,7 @@ export const speakers: Speaker[] = [
   {
     name: "Antonio Luque",
     organisation:
-      "Professor of Electronics Engineering at the University of Seville",
+      "IEEE Director & Vice President of Member and Geographic Activities",
     country: "Spain",
     image:
       "https://res.cloudinary.com/dndykifci/image/upload/v1755802694/download_kquwfr.jpg",
@@ -27,8 +27,11 @@ export const speakers: Speaker[] = [
     organisation:
       "Treasurer at IEEE R8 & Digital Communication and Microwave Measurement & Visiting Professor at ESIGELEC",
     country: "Poland",
+    customCountryName: "UK & Ireland",
     image:
       "https://res.cloudinary.com/dndykifci/image/upload/v1755688178/1517362574579_xza2u9.jpg",
+    customFlag:
+      "https://res.cloudinary.com/dndykifci/image/upload/v1756041726/9068eafd-19bb-42a5-a00f-d560cea7e1da_g6bae4.jpg",
   },
   {
     name: "Tiziana Tambosso",
@@ -112,7 +115,8 @@ export const speakers: Speaker[] = [
     name: "Feriel Saied",
     organisation:
       "Business Intelligence Consultant at SWORD Group & IEEE YP Benelux Affinity Group Vice Chair",
-    country: "Tunisia",
+    country: "Luxembourg",
+    customCountryName: "Benelux",
     image:
       "https://res.cloudinary.com/dndykifci/image/upload/v1755689552/1716326823968_inuqvb.jpg",
   },
@@ -142,7 +146,7 @@ export const speakers: Speaker[] = [
     name: "Roua Touhri",
     organisation:
       "R8 representative of Mentoring Program for MGA Young Professional Chair & IEEE Computer Society Chapter - France Section",
-    country: "Tunisia",
+    country: "France",
     image:
       "https://res.cloudinary.com/dndykifci/image/upload/v1755781324/download_s3vnaa.jpg",
   },
@@ -153,14 +157,6 @@ export const speakers: Speaker[] = [
     country: "Tunisia",
     image:
       "https://res.cloudinary.com/dndykifci/image/upload/v1755781607/download_vyy3q2.jpg",
-  },
-  {
-    name: "Wajih Letaief ",
-    organisation:
-      "IEEE Tunisia Section CyberSecurity Local Group Chair & Executive Manager New Ways Holding",
-    country: "Tunisia",
-    image:
-      "https://res.cloudinary.com/dndykifci/image/upload/v1755803448/3A8m6dT_giygxy.png",
   },
   {
     name: "Baha eddine Hammou",
