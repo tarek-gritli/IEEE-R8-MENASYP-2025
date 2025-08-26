@@ -44,11 +44,8 @@ export default function Navbar() {
         </div>
 
         <div className="hidden md:flex items-center">
-          <Link href="/registration">
-            <ActionButton
-              text="Register for the Technical Pass!"
-              disabled={false}
-            />
+          <Link href="https://slimbelabria.github.io/MenaSyp-App/">
+            <ActionButton text="Download the Mobile App!" disabled={false} />
           </Link>
         </div>
 
@@ -85,9 +82,9 @@ export default function Navbar() {
               </Link>
             ))}
             <div className="pt-4">
-              <Link href="/registration">
+              <Link href="https://slimbelabria.github.io/MenaSyp-App/">
                 <ActionButton
-                  text="Register for the Technical Pass!"
+                  text="Download the Mobile App!"
                   disabled={false}
                   onClick={() => setMobileMenuOpen(false)}
                 />

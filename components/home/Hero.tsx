@@ -70,9 +70,9 @@ const Hero = () => {
           </div>
         </motion.div>
         <motion.div variants={fadeInUp} transition={{ delay: 0.8 }}>
-          <Link href="/registration">
+          <Link href="https://slimbelabria.github.io/MenaSyp-App/">
             <ActionButton
-              text="Register for the Technical Pass!"
+              text="Download the Mobile App!"
               className="mt-4"
               disabled={false}
             />
