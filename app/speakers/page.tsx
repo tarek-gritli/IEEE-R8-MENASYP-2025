@@ -78,7 +78,7 @@ const Speakers = () => {
             animate="visible"
             style={{ opacity: 1 }}
           >
-            {speakers.slice(2).map((speaker, index) => (
+            {speakers.slice(1).map((speaker, index) => (
               <SpeakerCard
                 key={index}
                 speaker={speaker}
