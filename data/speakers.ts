@@ -7,14 +7,6 @@ export const speakers: Speaker[] = [
       "https://res.cloudinary.com/dndykifci/image/upload/v1755802688/download_mdpl87.jpg",
   },
   {
-    name: "Antonio Luque",
-    organisation:
-      "IEEE Director & Vice President of Member and Geographic Activities",
-    country: "Spain",
-    image:
-      "https://res.cloudinary.com/dndykifci/image/upload/v1755802694/download_kquwfr.jpg",
-  },
-  {
     name: "Abdulateef Aliyu",
     organisation:
       "GM Projects at Phase 3 Telecom & IEEE R8 Zone Representative",

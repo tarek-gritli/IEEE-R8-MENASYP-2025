@@ -22,24 +22,20 @@ const Speakers = () => {
     card: {
       hidden: {
         opacity: 0,
-        y: 30,
-        scale: 0.9,
+        y: 20,
       },
       visible: {
         opacity: 1,
         y: 0,
-        scale: 1,
         transition: {
-          type: "spring" as const,
-          stiffness: 100,
-          damping: 12,
-          duration: 0.6,
+          duration: 0.4,
+          ease: "easeOut",
         },
       },
     },
     hover: {
-      scale: 1.05,
-      transition: { duration: 0.2, type: "spring", stiffness: 300 },
+      scale: 1.03,
+      transition: { duration: 0.2, ease: "easeOut" },
     },
     tap: { scale: 0.98 },
   };
@@ -55,13 +51,13 @@ const Speakers = () => {
         {/* Guest Speakers Section */}
         <div className="mb-6">
           <motion.div
-            className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto"
+            className="flex items-center justify-center mx-auto"
             variants={containerVariants}
             initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.05, margin: "-100px" }}
+            animate="visible"
+            style={{ opacity: 1 }}
           >
-            {speakers.slice(0, 2).map((speaker, index) => (
+            {speakers.slice(0, 1).map((speaker, index) => (
               <SpeakerCard
                 key={`guest-${index}`}
                 speaker={speaker}
@@ -79,8 +75,8 @@ const Speakers = () => {
             className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"
             variants={containerVariants}
             initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.05, margin: "-100px" }}
+            animate="visible"
+            style={{ opacity: 1 }}
           >
             {speakers.slice(2).map((speaker, index) => (
               <SpeakerCard

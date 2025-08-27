@@ -55,6 +55,7 @@ const SpeakerCard: React.FC<SpeakerCardProps> = ({
       variants={variants.card}
       whileHover={variants.hover}
       whileTap={variants.tap}
+      style={{ opacity: 1, transform: 'none' }}
     >
       <Card
         className={`h-full transition-shadow duration-300 hover:shadow-lg ${cardStyles} ${
