@@ -4,7 +4,11 @@ export const programSchedule: DaySchedule[] = [
     title: "Day 1 - Opening Day",
     events: [
       {
-        time: "2:00 PM – 4:15 PM",
+        time: "8:00 AM – 2:00 PM",
+        title: "Arrivals & Hotel Check-in",
+      },
+      {
+        time: "2:00 PM – 4:40 PM",
         title: "Opening Ceremony",
         subItems: [
           {
@@ -13,46 +17,45 @@ export const programSchedule: DaySchedule[] = [
           },
           {
             name: "Opening Words",
-            duration: "2:20 – 3:50 PM",
+            duration: "2:20 – 3:55 PM",
             speakers: [
               "Hanine Sassi & Rami Troudi – Chair & Vice Chair of MENASYP (5 min)",
-              "Hamza Rezgui – IEEE INSAT SB Chair (2 min)",
+              "Hamza Rezgui – IEEE INSAT SB Chair (3 min)",
               "Sleh Ouerheni – INSAT Director (3 min)",
-              "Sofiane Ouni – INSAT DVURE (5 min)",
-              "Afef Ben Abdelghani – IEEE INSAT SB Counselor (2 min)",
-              "IEEE Tunisia Section Representative (5 min)",
-              "Kathleen A. Kramer – IEEE President (20 min)",
-              "Antonio Luque – IEEE MGA (20 min)",
-              "Ala Chalghaf – IEEE R8 SAC Representative (5 min)",
-              "Feriel Saied – IEEE R8 YP Representative (5 min)",
+              "Sofiane Ouni – INSAT DVURE (3 min)",
+              "Afef Ben Abdelghani – IEEE INSAT SB Counselor (3 min)",
+              "Hassene Mnif – IEEE Tunisia Section Chair (5min)",
+              "Kathleen A. Kramer – IEEE President (20min)",
+              "Abdullateef Aliyu – IEEE R8 Representative and R8 SAC Past-Chair (5min)",
+              "Ala Chalghaf – IEEE R8 SAC Representative (5min)",
+              "Mohamed Saeed Darweesh – IEEE R8 YP Committee Chair (5min)",
             ],
           },
           {
             name: "Artistic Break",
-            duration: "3:50 – 4:00 PM",
+            duration: "3:55 – 4:05 PM",
           },
           {
             name: "Sponsors & Partners Interventions",
-            duration: "4:00 – 4:25 PM",
+            duration: "4:05 – 4:30 PM",
             speakers: [
-              "Abd Elrahmen Metwally – IEEE AESS Representative (5 min)",
-              "Video – IEEE Foundation (3 min)",
-              "Tarek Belhedi – SNA Representative (5 min)",
-              "Attijeri Representative (5 min)",
+              "Abd Elrahmen Metwally– IEEE AESS Representative (5min)",
+              "Video – IEEE Foundation (3min)",
+              "Tarek Belhedi– SNA Representative (5min)",
             ],
           },
           {
             name: "Closing Show",
-            duration: "4:25 – 4:35 PM",
+            duration: "4:30 – 4:40 PM",
           },
         ],
       },
       {
-        time: "4:35 – 4:50 PM",
+        time: "4:40 – 4:55 PM",
         title: "Welcoming Reception & Buffet",
       },
       {
-        time: "4:50 – 5:50 PM",
+        time: "4:55 – 5:55 PM",
         title: "Poster Session",
       },
       {
