@@ -57,15 +57,13 @@ const Speakers = () => {
             animate="visible"
             style={{ opacity: 1 }}
           >
-            {speakers.slice(0, 1).map((speaker, index) => (
-              <SpeakerCard
-                key={`guest-${index}`}
-                speaker={speaker}
-                index={index}
-                isGuestSpeaker={true}
-                variants={animationVariants}
-              />
-            ))}
+            <SpeakerCard
+              key={`guest-0`}
+              speaker={speakers[0]}
+              index={0}
+              isGuestSpeaker={true}
+              variants={animationVariants}
+            />
           </motion.div>
         </div>
 
