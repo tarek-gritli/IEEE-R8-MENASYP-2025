@@ -10,25 +10,6 @@ import { motion } from "framer-motion";
 import { fadeInUp, staggerContainer } from "@/lib/animations/variants";
 
 const Hero = () => {
-  const [daysLeft, setDaysLeft] = useState<number | null>(null);
-
-  useEffect(() => {
-    const calculateDaysLeft = () => {
-      const daysRemaining = Math.ceil(
-        (new Date("2025-08-27").getTime() - new Date().getTime()) /
-          (1000 * 60 * 60 * 24)
-      );
-      setDaysLeft(daysRemaining);
-    };
-
-    calculateDaysLeft();
-
-    // Optionally update daily
-    const interval = setInterval(calculateDaysLeft, 86400000); // 24 hours
-
-    return () => clearInterval(interval);
-  }, []);
-
   return (
     <HeroGradient
       backgroundType="image"
@@ -53,7 +34,7 @@ const Hero = () => {
           variants={fadeInUp}
           transition={{ delay: 0.4 }}
         >
-          {daysLeft !== null ? `${daysLeft} days left` : "Loading..."}
+          Happening now !
         </motion.h1>
         <motion.div
           className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4"
