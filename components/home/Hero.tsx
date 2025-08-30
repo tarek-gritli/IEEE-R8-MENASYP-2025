@@ -34,7 +34,7 @@ const Hero = () => {
           variants={fadeInUp}
           transition={{ delay: 0.4 }}
         >
-          Happening now !
+          Event Ended
         </motion.h1>
         <motion.div
           className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4"
